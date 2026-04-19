@@ -1,0 +1,39 @@
+# ── Core RAG stack ────────────────────────────────────────────────
+# colpali-engine 0.3.4 is compatible with ColPali v1.2 checkpoints
+# and avoids transformers 5.x PEFT 'llava' adapter conversion failures.
+colpali-engine==0.3.4
+torch>=2.1.0
+transformers>=4.46.1,<4.47.0
+peft>=0.11.0,<0.12.0
+accelerate>=0.34.0,<1.1.0
+einops>=0.7.0
+
+# ── PDF rendering ─────────────────────────────────────────────────
+pymupdf>=1.24.0                # Fast PDF → image (no poppler dep)
+pdf2image>=1.17.0              # Fallback (needs: brew install poppler)
+Pillow>=10.0.0
+
+# ── Vector store ──────────────────────────────────────────────────
+qdrant-client>=1.9.0
+
+# ── Hybrid retrieval ──────────────────────────────────────────────
+rank-bm25>=0.2.2
+nltk>=3.8.1
+
+# ── VLM Answer Generation ─────────────────────────────────────────
+google-genai>=0.3.0
+openai>=1.30.0
+
+# ── Web UI ────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Evaluation & utilities ────────────────────────────────────────
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+numpy>=1.26.0
+pandas>=2.2.0
+packaging>=24.0
+
+# ── Testing ───────────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-mock>=3.14.0

@@ -1,0 +1,181 @@
+query_id,question,modality,mode,top1_doc,top1_page,top1_score,top_k_docs,top_k_pages,retrieval_latency,gen_latency,total_latency,answer,recall_at_1,recall_at_3,recall_at_5,rr
+q01,What is the total budget allocation mentioned in the report?,table,colpali,ESA_Report,82,12.175718026176451,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[82, 39, 104, 8, 49]",1465.412,7.551,1472.963,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q02,What trend does the main data chart show over the years presented?,chart,colpali,WHO_Report,19,12.632089940725042,"['WHO_Report', 'WHO_Report', 'WHO_Report', 'ESA_Report', 'WHO_Report']","[19, 26, 24, 11, 17]",0.514,1.475,1.989,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q03,What are the main objectives stated in the executive summary?,text,colpali,ESA_Report,4,15.196450728313152,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[4, 6, 107, 44, 57]",0.504,1.782,2.286,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q04,What geographical regions are highlighted in the maps or figures?,figure,colpali,WHO_Report,91,15.291883366729618,"['WHO_Report', 'ESA_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report']","[91, 110, 19, 63, 85]",0.482,1.205,1.688,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q05,What are the key findings or conclusions of the report?,text,colpali,ESA_Report,75,12.526497705310238,"['ESA_Report', 'WHO_Report', 'ESA_Report', 'WHO_Report', 'WHO_Report']","[75, 34, 38, 21, 87]",0.477,2.445,2.922,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q06,What specific numbers or statistics are presented in the data tables?,table,colpali,WHO_Report,124,14.711403005881902,"['WHO_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report']","[124, 99, 126, 120, 102]",0.533,2.354,2.888,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q07,What organizations or institutions are mentioned in the document?,text,colpali,WHO_Report,79,12.963095022030446,"['WHO_Report', 'ESA_Report', 'WHO_Report', 'WHO_Report', 'ESA_Report']","[79, 9, 93, 1, 99]",0.522,2.157,2.679,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q08,Describe the visual layout of the most complex figure or infographic.,figure,colpali,WHO_Report,61,10.228084325749723,"['WHO_Report', 'ESA_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report']","[61, 46, 13, 20, 17]",0.498,1.265,1.763,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q09,What time period or years does the data in this report cover?,text,colpali,ESA_Report,48,13.138296911862,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[48, 98, 92, 90, 106]",0.508,1.332,1.839,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q10,What recommendations or action items are proposed?,text,colpali,ESA_Report,49,14.266670683654098,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[49, 35, 34, 32, 74]",0.525,1.385,1.909,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q01,What is the total budget allocation mentioned in the report?,table,hybrid,ESA_Report,82,1.0,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[82, 39, 104, 8, 80]",1.189,1.78,2.97,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q02,What trend does the main data chart show over the years presented?,chart,hybrid,WHO_Report,19,0.7,"['WHO_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report', 'ESA_Report']","[19, 32, 24, 26, 11]",0.508,1.697,2.205,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q03,What are the main objectives stated in the executive summary?,text,hybrid,ESA_Report,4,0.7787713370176804,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[4, 6, 107, 25, 44]",0.49,2.216,2.706,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q04,What geographical regions are highlighted in the maps or figures?,figure,hybrid,ESA_Report,110,0.826398438345403,"['ESA_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report']","[110, 91, 19, 63, 85]",0.494,1.458,1.953,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q05,What are the key findings or conclusions of the report?,text,hybrid,ESA_Report,75,0.7,"['ESA_Report', 'WHO_Report', 'ESA_Report', 'WHO_Report', 'ESA_Report']","[75, 34, 38, 21, 56]",0.487,2.818,3.304,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q06,What specific numbers or statistics are presented in the data tables?,table,hybrid,WHO_Report,124,0.7,"['WHO_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report']","[124, 99, 95, 126, 120]",0.494,2.093,2.587,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q07,What organizations or institutions are mentioned in the document?,text,hybrid,WHO_Report,79,0.7,"['WHO_Report', 'ESA_Report', 'WHO_Report', 'ESA_Report', 'WHO_Report']","[79, 9, 93, 68, 35]",0.484,1.838,2.322,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q08,Describe the visual layout of the most complex figure or infographic.,figure,hybrid,WHO_Report,61,0.7,"['WHO_Report', 'ESA_Report', 'WHO_Report', 'WHO_Report', 'WHO_Report']","[61, 46, 13, 20, 17]",0.502,1.292,1.794,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q09,What time period or years does the data in this report cover?,text,hybrid,ESA_Report,48,0.7,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[48, 98, 92, 90, 2]",0.505,1.476,1.981,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,
+q10,What recommendations or action items are proposed?,text,hybrid,ESA_Report,49,0.8639600184621268,"['ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report', 'ESA_Report']","[49, 35, 34, 32, 6]",0.481,1.737,2.218,"Error generating answer: 400 API key not valid. Please pass a valid API key. [reason: ""API_KEY_INVALID""
+domain: ""googleapis.com""
+metadata {
+  key: ""service""
+  value: ""generativelanguage.googleapis.com""
+}
+, locale: ""en-US""
+message: ""API key not valid. Please pass a valid API key.""
+]",,,,

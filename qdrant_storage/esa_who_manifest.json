@@ -1,0 +1,1986 @@
+[
+  {
+    "id": 0,
+    "doc_name": "ESA_Report",
+    "page_num": 1,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "Euratom Supply Agency\nAnnual Report 2023\nEuratom\nSupply\nAgency\nESA",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0001.jpg"
+  },
+  {
+    "id": 1,
+    "doc_name": "ESA_Report",
+    "page_num": 2,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "Luxembourg: Publications Office of the European Union, 2024\n\u00a9 European Union, 2024\nThe European Commission\u2019s reuse policy is implemented under Commission Decision 2011/833/EU of 12 December 2011 on the \nreuse of Commission documents (OJ L 330, 14.12.2011, p. 39, ELI: http://data.europa.eu/eli/dec/2011/833/oj).\nUnless otherwise noted, the reuse of this document is authorised under the Creative Commons Attribution 4.0 International (CC BY \n4.0) licence (https://creativecommons.org/licenses/by/4.0/",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0002.jpg"
+  },
+  {
+    "id": 2,
+    "doc_name": "ESA_Report",
+    "page_num": 3,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "Foreword\nI am writing these introductory words as the new Director General of the \nEuratom Supply Agency, a\u00a0role which I\u00a0have taken up on 1 May 2024.\nThe Agency finds itself in a\u00a0complex and challenging environment. In 2023, \nthe nuclear supply market continued to face supply uncertainties linked to \nthe impact of the war of aggression in Ukraine and the need to diversify \nfrom Russian supply and a\u00a0changing geopolitical environment. At the same \ntime, plans in some countries to extend or expand ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0003.jpg"
+  },
+  {
+    "id": 3,
+    "doc_name": "ESA_Report",
+    "page_num": 4,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n2\nContents\nExecutive summary......................................................................................................................................................................................................................................4\nAbbreviations.......................................................................................................................................................................................",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0004.jpg"
+  },
+  {
+    "id": 4,
+    "doc_name": "ESA_Report",
+    "page_num": 5,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3\n5. Key achievements................................................................................................................................................................................................................................69\n5.1. Mission and governance.........................................................................................................................................................................................................69\n5.2. Principal activi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0005.jpg"
+  },
+  {
+    "id": 5,
+    "doc_name": "ESA_Report",
+    "page_num": 6,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n4\nExecutive summary\nThis comprehensive report describes the current state and \nfuture projections of the nuclear fuel market in the European \nUnion. It emphasises the critical aspects of nuclear fuel \nconsumption, procurement trends and strategic management. \nAmidst the backdrop of geopolitical tensions, particularly \nthe Russian invasion of Ukraine, the EU is actively seeking \nto diversify its energy sources and reduce dependency on \nRussian nuclear s",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0006.jpg"
+  },
+  {
+    "id": 6,
+    "doc_name": "ESA_Report",
+    "page_num": 7,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "\ufeff\n5\ndiversifying nuclear fuel supplies for VVER-type reactors and \nsupporting Ukraine\u2019s nuclear safety amid ongoing conflicts, \nparticularly at the Zaporizhzhia nuclear power plant.\nThe EU continued to advance its decarbonisation agenda, \nintegrating nuclear energy in the scope of several legal \ninstruments designed to achieve the European Green Deal \nobjectives. Notable developments included the reform \nof the Electricity Market Design and the adoption of the \nNet-Zero Industry Act, which suppo",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0007.jpg"
+  },
+  {
+    "id": 7,
+    "doc_name": "ESA_Report",
+    "page_num": 8,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n6\nThe ESA put major emphasis on securing the supply of source \nmaterials for radioisotope production, monitoring and advising \non the security of supply for medical radioisotopes, which \nare challenges due to dependencies on Russian production. \nIt co-chaired the European Observatory on the Supply of \nMedical Radioisotopes with the Nuclear Medicine Europe \n(NMEU), addressing supply chain issues. During 2023, the \nObservatory held two plenary meetings.\n",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0008.jpg"
+  },
+  {
+    "id": 8,
+    "doc_name": "ESA_Report",
+    "page_num": 9,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "\ufeff\n7\nAbbreviations\nCIS\nCommonwealth of Independent States\nESA\nEuratom Supply Agency\nEuratom\nEuropean Atomic Energy Community\nIAEA\nInternational Atomic Energy Agency\nIEA\nInternational Energy Agency\nNEA (OECD)\nNuclear Energy Agency (Organisation for Economic Co-operation and Development)\n(US) DoE\nUnited States Department of Energy\n(US) NRC\nUnited States Nuclear Regulatory Commission\nDU\ndepleted uranium\nEIA\nenvironmental impact assessment\nERU\nenriched reprocessed uranium\nEUP\nenriched uranium product",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0009.jpg"
+  },
+  {
+    "id": 9,
+    "doc_name": "ESA_Report",
+    "page_num": 10,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n8\n1. Nuclear fuel supply and demand \nin the EU\n1\t\nSource: Net electricity generation by type of fuel (Eurostat)\u00a0\u2013 aggregated monthly data extracted on 23\u00a0May 2024.\nThis overview of nuclear fuel supply and demand in the EU is \nbased on information that the utilities or their procurement \norganisations provided in an annual survey covering:\n\u2022\t acquisition prices for natural uranium;\n\u2022\t the amounts of fuel loaded into reactors;\n\u2022\t estimates of future fuel",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0010.jpg"
+  },
+  {
+    "id": 10,
+    "doc_name": "ESA_Report",
+    "page_num": 11,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "1 .  N u c l e a r  f u e l  s u p p l y  a n d  d e m a n d  i n  t h e  E U\n9\nMOX fuel and reprocessed uranium can be considered as \ndomestic secondary sources that reduce the requirements \nfor natural uranium. In 2023, they are equivalent to 3.6% \nof the EU\u2019s annual natural uranium requirements. It is up to \nthe Member States and their corresponding national policies \nwhether they opt to consider the spent fuel as radioactive \nwaste or as a\u00a0 valuable source of new material after \nreprocessing",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0011.jpg"
+  },
+  {
+    "id": 11,
+    "doc_name": "ESA_Report",
+    "page_num": 12,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n10\nAn analysis of differences between gross and net future \nrequirements for NatU and SWU in the next decade indicates \nthat demand for \u2018secondary sources\u2019 is likely to increase \n(Figure 2). The trend is also influenced by fluctuating changes \nto the gross requirements.\nFigure 2. Estimated future use of secondary sources\nNatU equivalent - Pu\nNatU equivalent - Reprocessed U\nNatU equivalent - Reprocessed U\nSWU equivalent - Pu\nSWU equivalent - Reprocessed",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0012.jpg"
+  },
+  {
+    "id": 12,
+    "doc_name": "ESA_Report",
+    "page_num": 13,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "1 .  N u c l e a r  f u e l  s u p p l y  a n d  d e m a n d  i n  t h e  E U\n11\nDemand for natural uranium \nin the EU accounted for \napproximately 22% of global \nuranium requirements.\nIn 2023, similarly to 2022, EU utilities loaded less material \ninto reactors than they bought, in contrast to the 8 years \nbefore 2022 when they bought less uranium than they \nloaded into reactors. Figure 3 shows the quantities of natural \nuranium feed contained in fuel loaded into EU reactors and \nnatural uranium",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0013.jpg"
+  },
+  {
+    "id": 13,
+    "doc_name": "ESA_Report",
+    "page_num": 14,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n12\n3.\u2002 ESA \u2018MAC-3\u2019 multiannual U\u2083O\u2088 price: the weighted \naverage U\u2083O\u2088 price paid by EU utilities under multiannual \ncontracts which were concluded or for which the pricing \nmethod was amended in the past 3 years and under which \ndeliveries were made, was calculated to be:\nEUR\u00a0103.56/kgU contained \nin U\u2083O\u2088\nA 36% increase from \nEUR\u00a076.19//kgU in 2022\nUSD\u00a041.95 /lb U\u2083O\u2088\nA 36% increase from \nUSD\u00a030.86/lb U\u2083O\u2088 in 2022\nThe ESA multiannual U\u2083O\u2088 price is not f",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0014.jpg"
+  },
+  {
+    "id": 14,
+    "doc_name": "ESA_Report",
+    "page_num": 15,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "1 .  N u c l e a r  f u e l  s u p p l y  a n d  d e m a n d  i n  t h e  E U\n13\nOrigin of fuel supplies\nIn 2023, natural uranium supplies to the EU continued to come from diverse sources. The origins of natural uranium supplied to \nEU utilities remained similar to 2022, though there were some changes in market share.\nTable 2. Origins of uranium delivered to EU utilities in 2023 (tU)\nOrigin\nQuantity\nShare (%)\nChange in quantities \n2022/2023 (%)\nCanada\n4\u00a0801\n32.94\n86.26\nRussia\n3\u00a0419\n23.45\n72.69\nK",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0015.jpg"
+  },
+  {
+    "id": 15,
+    "doc_name": "ESA_Report",
+    "page_num": 16,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n14\nSimilarly to the previous year, the same four countries, though \nin different proportion, provided over 91% of all-natural \nuranium supplied to the EU in 2023.\nOver 91% of natural \nuranium supplied to the EU \ncame from four producing \ncountries.\nNatural uranium produced in Commonwealth of Independent \nStates (CIS) countries accounted for 46.30% of all-natural \nuranium delivered to EU utilities. CIS deliveries amounted \nto 6\u00a0750\u00a0tU, which is 21.3% mo",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0016.jpg"
+  },
+  {
+    "id": 16,
+    "doc_name": "ESA_Report",
+    "page_num": 17,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "1 .  N u c l e a r  f u e l  s u p p l y  a n d  d e m a n d  i n  t h e  E U\n15\nFigure 6. Purchases of natural uranium by EU utilities, by origin, 2014-2023 (tU)\nSouth Africa\nCanada\nUnited States\nRussia\nEU\nKazakhstan\nRe-enriched tails\nNiger\nMalawi\nNamibia\nOther\nAustralia\nUkraine\nUzbekistan\nHEU feed\n0 000\n2 000\n4 000\n6 000\n8 000\n10 000\n12 000\n14 000\n16 000\n2014\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\nConversion services\nUnder separate conversion contracts, 8\u00a0091\u00a0tU were converted, \naccounti",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0017.jpg"
+  },
+  {
+    "id": 17,
+    "doc_name": "ESA_Report",
+    "page_num": 18,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n16\nTable 3. Provision of conversion services to EU utilities\nConverter\nQuantity in \n2023 (tU)\nShare in \n2023 (%)\nQuantity in 2022 \n(tU)\nShare in 2022 \n(%)\nChange in \nquantities \n2022/2023 (%)\nOrano (EU)\n3\u00a0834\n28.69\n4\u00a0083\n37.34\n-6.09\nRosatom (Russia)\n3\u00a0543\n26.51\n2\u00a0444\n22.35\n44.97\nCameco (Canada)\n2\u00a0525\n18.90\n2\u00a0314\n21.16\n9.12\nConverDyn (US)\n2\u00a0448\n18.32\n1\u00a0782\n16.30\n37.32\nUnspecified\n1\u00a0013\n7.58\n311\n2.84\n226.03\nTotal\n13\u00a0364\n100\n10\u00a0934\n100\n22.22\nDue to roundi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0018.jpg"
+  },
+  {
+    "id": 18,
+    "doc_name": "ESA_Report",
+    "page_num": 19,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "1 .  N u c l e a r  f u e l  s u p p l y  a n d  d e m a n d  i n  t h e  E U\n17\nTable 4. Origin of enrichment services to EU utilities\nEnrichment origin\nEUP\ntU 2023\nUranium feed\n2023 (tU)\nQuantities in\n2023 (tSW)\nSW share in\n2023 (%)\nQuantities in\n2022 (tSW)\nSW share in\n2022 (%)\nEU\n1\u00a0029\n7\u00a0899\n6\u00a0728\n54.88\n6\u00a0678\n62.23\nRussia\n649\n5\u00a0370\n4\u00a0647\n37.90\n3\u00a0239\n30.18\nOther *\n113\n937\n885\n7.22\n815\n7.59\nTOTAL\n1\u00a0791\n14\u00a0205\n12\u00a0260\n100\n10\u00a0732\n100\nFigure 8. Supply of enrichment to EU utilities by provider, 2014",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0019.jpg"
+  },
+  {
+    "id": 19,
+    "doc_name": "ESA_Report",
+    "page_num": 20,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n18\n1.5. Inventories\nAt the end of 2023, the natural uranium equivalent in \ninventories owned by EU utilities totalled 37\u00a0 655\u00a0 tU. The \ninventories comprised uranium at different stages of the \nnuclear fuel cycle (natural uranium, in-process for conversion, \nenrichment, fuel fabrication and fresh fuel), stored at EU or \nother nuclear facilities.\nFigure 9. Total natural uranium equivalent inventories owned by EU utilities at the end of the year, by chem",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0020.jpg"
+  },
+  {
+    "id": 20,
+    "doc_name": "ESA_Report",
+    "page_num": 21,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "1 .  N u c l e a r  f u e l  s u p p l y  a n d  d e m a n d  i n  t h e  E U\n19\nA quantitative analysis shows that EU utilities are well \ncovered under existing contracts with EU and third-country \nsuppliers for natural uranium, conversion and enrichment \nservices. However, when looking at minimum contractual \narrangements, the situation is different.\nThe supply of natural uranium is well secured until 2025. From \nmid-2027, the supply drops to below 80% of requirements \nthen to 67% in 2029. It ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0021.jpg"
+  },
+  {
+    "id": 21,
+    "doc_name": "ESA_Report",
+    "page_num": 22,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n20\nThe supply of enrichment services is well secured over the \nwhole period of analysis. The maximum coverage rate varies \nbetween 127% and 113% up to 2030, falling only to 94% \nin 2029 ending at 73% in 2032. The minimum contractual \ncoverage rate oscillates from 111% to 91% in 2024-2028, \nthen drops to 77% in 2029 to reach 57% in 2032.\nFigure 12. Coverage rate for enrichment services, 2024-2032 (%)\n2024\n2025\n2026\n2027\n2028\n2029\n2030\n2031\n2032\n0%\n10%\n2",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0022.jpg"
+  },
+  {
+    "id": 22,
+    "doc_name": "ESA_Report",
+    "page_num": 23,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "2 .  S e c u r i t y  o f  s u p p l y\n21\n2. Security of supply\n2\t\nREPowerEU Plan: Communication from the Commission to the European Parliament, the European Council, the Council, the European Economic and Social Committee \nand the Committee of Regions, adopted on 18.05.2022\u00a0\u2013 COM(2022) 230 final.\nThe regular and uninterrupted supply of fuels, both for power \nand non-power applications of nuclear energy, is of paramount \nimportance for the European Union. Nuclear power plants \ngenerate almost a\u00a0",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0023.jpg"
+  },
+  {
+    "id": 23,
+    "doc_name": "ESA_Report",
+    "page_num": 24,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n22\nThis \nchapter \npresents \nthe \nAgency\u2019s \nanalysis \nand \nrecommendations based on data provided by EU utilities and \ninformation from monitoring the EU nuclear fuel market and \nglobal developments.\n2.1. Analysis of market \ntrends\nThe Agency has compiled comprehensive statistics on the \nsituation of the EU nuclear market in Chapter 1. This section \nanalyses market trends and developments and their impact \non the security of supply.\nRussia\u2019s invasion of",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0024.jpg"
+  },
+  {
+    "id": 24,
+    "doc_name": "ESA_Report",
+    "page_num": 25,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "2 .  S e c u r i t y  o f  s u p p l y\n23\nthe uncertainty of available open-market conversion and \nenrichment capacity in the coming years.\nAll utilities have nuclear material in their inventory\u00a0 to cover \nbetween one to more than three reloads each, with the vast \nmajority covered for more than two reloads. More than 60% of \nthe inventory is kept in the form of enriched uranium or fresh \nfuel.\nWhether the inventory level is sufficient for a\u00a0particular utility \ndepends on its profile and risk fa",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0025.jpg"
+  },
+  {
+    "id": 25,
+    "doc_name": "ESA_Report",
+    "page_num": 26,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n24\nLike in the other segments of the fuel cycle, due to the effect \nof VVER fresh fuel stockpiling, Russian supplies were higher \nthan in 2022 (almost 45%). Consistently, the proportion of \nconversion provided as part of contracts \u2018bundled\u2019 with other \nservices (fresh fuel fabrication, EUP) increased from one \nthird in 2022 to 39% as, for most \u2018bundled\u2019 VVER contracts, \nconversion services are carried out in Russia.\nEnrichment\nIn 2023, enrichment servi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0026.jpg"
+  },
+  {
+    "id": 26,
+    "doc_name": "ESA_Report",
+    "page_num": 27,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "2 .  S e c u r i t y  o f  s u p p l y\n25\nWork continues to develop alternative fuel designs for \nVVER-440\u00a0 (8) reactors and to cooperate with suppliers other \nthan the original suppliers. In some cases, licensing with \nthe respective safety national authorities has started and \ndummy fuel assembly tested. In the meantime, utilities have \nincreased their fuel stocks to fill the gap until alternative fuel \nis available and licensed. This has led to a\u00a0further increase \nin the uranium, conversion a",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0027.jpg"
+  },
+  {
+    "id": 27,
+    "doc_name": "ESA_Report",
+    "page_num": 28,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n26\nThe ESA U\u2083O\u2088 price indices were 9%, 14% and 36% higher \nthan 2022 respectively. At the same time, price indices of \nuranium originating in CIS countries were 28%, 26% and 25% \nlower than the price for uranium of non-CIS origin.\nOn the global market, the average spot price of UxC natural \nuranium was 26% up and amounted to USD\u00a0 62.13 per lb \nU\u2083O\u2088. The UxC average long-term natural uranium price was \n20% up and amounted to USD\u00a057.83 per lb U\u2083O\u2088.\nCompa",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0028.jpg"
+  },
+  {
+    "id": 28,
+    "doc_name": "ESA_Report",
+    "page_num": 29,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "2 .  S e c u r i t y  o f  s u p p l y\n27\nEurope needs to boost its \ncapacity for the enrichment \nof source materials and \nstable isotopes.\nEurope needs to boost its capacity for the enrichment of \nsource materials and stable isotopes, which is only possible \nwith considerable investment. The lack of EU-based \nelectromagnetic or other suitable enrichment capability is \na\u00a0major concern. Similarly, recycling/reusing costly enriched \nsource materials would help reduce waste and increase EU \ncompeti",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0029.jpg"
+  },
+  {
+    "id": 29,
+    "doc_name": "ESA_Report",
+    "page_num": 30,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n28\nFollow best practice in security \nof supply\nUnderpinning the stability and resilience of nuclear fuel \nand services supplies are a\u00a0set of strategies that prioritise \ndiversification and long-term planning. Utilities can reduce \ntheir dependence on individual providers and mitigate the \nrisk of supply disruptions by diversifying their supply chains \nand contracting with a\u00a0range of reliable suppliers. Long-term \ncontracts provide a\u00a0stable foundation f",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0030.jpg"
+  },
+  {
+    "id": 30,
+    "doc_name": "ESA_Report",
+    "page_num": 31,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "2 .  S e c u r i t y  o f  s u p p l y\n29\nFuel supply chain actors should also maintain inventories to \navoid interruptions in the nuclear fuel supply chain.\nIn building inventories, due care must be paid to determining \nthe appropriate chemical-physical specifications and amounts, \ngiven the lead times in the fuel cycle steps. Stock should \ninclude fresh fuel in quantities that can respond to supply \nchain delays or interruptions.\nEU Member States, producers and users are invited to take \na\u00a0 co",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0031.jpg"
+  },
+  {
+    "id": 31,
+    "doc_name": "ESA_Report",
+    "page_num": 32,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n30\nIndustry investment, \nparticularly in enrichment and \nconversion capacities, would \nnot be viable without some \nform of political commitment.\nThe EU, Euratom Member States, producers and users could \nbenefit from an international multilateral approach involving all \ncountries concerned to significantly reduce the exposure to and \nwhere possible to phase-out suppliers with a\u00a0high-risk profile.\nLacking short-term reliable supplies, to cover residual \n",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0032.jpg"
+  },
+  {
+    "id": 32,
+    "doc_name": "ESA_Report",
+    "page_num": 33,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "2 .  S e c u r i t y  o f  s u p p l y\n31\nTowards a\u00a0stable long-term \nsupply chain\nAcross the globe, there is growing interest in nuclear energy \nas a\u00a0 contributor to achieving the 2050 climate objectives. \nThe 28th United Nations Climate Change Conference (COP28) \nacknowledged the importance of accelerating the deployment \nof low-carbon technologies including nuclear energy and saw \n22 world leaders (12 from EU Member States) sign a\u00a0pledge \nto triple nuclear energy capacity by 2050.\nSeveral EU ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0033.jpg"
+  },
+  {
+    "id": 33,
+    "doc_name": "ESA_Report",
+    "page_num": 34,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n32\nIncrease indigenous sources of supply\nIt will become increasingly \ncrucial to reduce to the extent \npossible uranium imports \nand demand of fuel-cycle \nservices as well as to promote \na\u00a0circular nuclear economy.\nWhile the nuclear market expands, it will become increasingly \ncrucial to reduce to the extent possible uranium imports and \ndemand of fuel-cycle services as well as to promote a\u00a0circular \nnuclear economy. To achieve this, Member States and ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0034.jpg"
+  },
+  {
+    "id": 34,
+    "doc_name": "ESA_Report",
+    "page_num": 35,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "2 .  S e c u r i t y  o f  s u p p l y\n33\nClear political decisions \nare needed at both EU \nand Member State level to \ntackle future HALEU supply \nvulnerabilities.\nConsideration should be given to building up EU production by \ncapitalising on the domestic industry, its capacities, know-how \nand technology, and in particular on maintaining EU technical \nknow-how on the metallisation process.\nEfforts should be continued to develop transport packaging \nsolutions and have them licensed across releva",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0035.jpg"
+  },
+  {
+    "id": 35,
+    "doc_name": "ESA_Report",
+    "page_num": 36,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n34\n3. Overview of EU developments\n3.1. Euratom\n3.1.1. EU nuclear energy in the \nwider context of EU energy policy \nand geopolitical challenges\nIn 2023, the European Commission continued its work to \nensure the safe use of nuclear energy for peaceful purposes \nin Member States that choose to use it. The Commission \nemphasised continuous improvements in nuclear safety, \nsecurity, and radiation protection, in particular to contribute to \nthe long-term dec",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0036.jpg"
+  },
+  {
+    "id": 36,
+    "doc_name": "ESA_Report",
+    "page_num": 37,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n35\nIn 2023, with the European Green Deal in its fourth \nyear of implementation and the REPowerEU strategy\u00a0 (16) \ncomplementing it, Europe continued to prove that it can deliver \na\u00a0united and decisive response to the global energy crisis.\nNuclear energy is included in the scope of several legal \ninstruments that entered into force, were adopted, or were \nunder negotiation in 2023. These legal instruments aimed to \ndeliver on the European Gre",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0037.jpg"
+  },
+  {
+    "id": 37,
+    "doc_name": "ESA_Report",
+    "page_num": 38,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n36\ncontinued its efforts in 2023 to facilitate the establishment of \nthe European SMR Industrial Alliance, paving the way for its \nlaunch in early 2024. To this end, the Commission co-organised \nan SMR stakeholder forum in October 2023 to review and \ndebate the outcomes of the pre-Partnership work and chart \nthe way forward. The main goal of the SMR Industrial Alliance \nis to facilitate and accelerate the development, demonstration, \nand deployment of ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0038.jpg"
+  },
+  {
+    "id": 38,
+    "doc_name": "ESA_Report",
+    "page_num": 39,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n37\nOn the Nuclear Decommissioning Assistance Programmes \n(NDAPs) in the multiannual financial framework for \n2021-2027, a\u00a0budget of EUR 1.18 bn\u00a0 (24) was allocated to \nsupport decommissioning activities in Lithuania, Bulgaria, \nSlovakia, and the JRC facilities. The NDAPs progressed in 2023 \nand continued to reduce nuclear and radiation-safety risks \nfor the concerned disused reactors. In Ignalina (Lithuania), \nfollowing the removal and safe",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0039.jpg"
+  },
+  {
+    "id": 39,
+    "doc_name": "ESA_Report",
+    "page_num": 40,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n38\n3.1.5. Cooperation with the United \nKingdom in the nuclear field \n(post-BREXIT)\nFollowing the successful conclusion of the Euratom/UK \nNuclear Cooperation Agreement (NCA) at the end of 2020, the \nCommission and the United Kingdom signed detailed technical \nadministrative arrangements for the implementation of the \nEuratom/UK NCA in January 2022.\nIn accordance with the provisions of the NCA, the United \nKingdom has participated as an observer in the ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0040.jpg"
+  },
+  {
+    "id": 40,
+    "doc_name": "ESA_Report",
+    "page_num": 41,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n39\ntwo multilateral agreements\u00a0(26) and their respective additional \nprotocol. Some of this work focused on the implementation \nof the \u2018safeguards by design\u2019 concept, integrating relevant \nsafeguard considerations into the design phase of nuclear \ninstallations.\nAs a\u00a0result of applying Euratom safeguards under the Euratom \nTreaty, no evidence was found in 2023 suggesting that nuclear \nmaterials were diverted from their intended uses in the ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0041.jpg"
+  },
+  {
+    "id": 41,
+    "doc_name": "ESA_Report",
+    "page_num": 42,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n40\nAt the launch event for the call, the EU nuclear stakeholders \nand Mariya Gabriel, the former European Commissioner for \nInnovation, Research, Culture, Education and Youth signed \na\u00a0 declaration on \u2018EU SMR 2030: Research & Innovation, \nEducation & Training\u2019.\u00a0 (29) The declaration focused on the \nkey role of research, innovation, education and training for \nthe safety of SMRs. It also called for further optimisation of \nMember States\u2019 actions on SMRs",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0042.jpg"
+  },
+  {
+    "id": 42,
+    "doc_name": "ESA_Report",
+    "page_num": 43,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n41\n3.1.9. Activities of the Joint \nResearch Centre\nThe Euratom research and training programme for 2021-2025 \ncontinues to drive the European Atomic Energy Community\u2019s \nefforts in nuclear research and training. This programme \nemphasises the continuous improvement of nuclear safety, \nsecurity, and radiation protection, complementing Horizon \nEurope\u2019s objectives, in the context of the energy transition. \nIn 2023, the JRC updated its organisa",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0043.jpg"
+  },
+  {
+    "id": 43,
+    "doc_name": "ESA_Report",
+    "page_num": 44,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n42\n(ii)\t\nthe implementation of EU international instruments on \nnuclear safety and safeguards; and\n(iii)\t instruments related to nuclear and radiological security.\nIt also continued its cooperation with EU and international \npartners.\nSince the start of the Russian war of aggression on Ukraine, \nthe JRC, in close collaboration with relevant partners, has been \nsupporting the European Commission by analysing nuclear \nand radiological threats, monitoring",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0044.jpg"
+  },
+  {
+    "id": 44,
+    "doc_name": "ESA_Report",
+    "page_num": 45,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n43\nTable 5. Nuclear power reactors in the EU-27 in 2023\n37\t Council directive 2011/70/Euratom\nCountry\nReactors in operation (under \nconstruction)\nNet capacity (MWe) (under \nconstruction)\nBelgium\n5\n3\u00a0928\nBulgaria\n2\n2\u00a0006\nCzechia\n6\n4\u00a0212\nFinland\n5\n4\u00a0394\nFrance\n56 (1)\n61\u00a0370 (1\u00a0650)\nGermany\u00a0(*)\n3\n4\u00a0055\nHungary\n4\n1\u00a0916\nNetherlands\n1\n482\nRomania\n2\n1\u00a0300\nSlovakia\u00a0(**)\n5 (1)\n2\u00a0308 (471)\nSlovenia\u00a0(***)\n1\n688\nSpain\n7\n7\u00a0123\nSweden\n6\n6\u00a0937\nTotal EU-27",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0045.jpg"
+  },
+  {
+    "id": 45,
+    "doc_name": "ESA_Report",
+    "page_num": 46,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n44\nNuclear Power\nin the EU in 2023\n14 357 t\nuranium\npurchased\n37 655 t*\nuranium\ninventory\n13 364 tU\nconversion\npurchased\n12 260 tSW\nenrichment\npurchased\n15 000 tU/y\nconversion\ncapacity\n16 200 tSW/y\nenrichment\ncapacity",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0046.jpg"
+  },
+  {
+    "id": 46,
+    "doc_name": "ESA_Report",
+    "page_num": 47,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n45\n100\noperating reactors*\nin 12 MS\n96 664 MWe*\nTotal\nnuclear\ncapacity\n \n587.6 TWh\nelectricity generated\n*)31 December 2023",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0047.jpg"
+  },
+  {
+    "id": 47,
+    "doc_name": "ESA_Report",
+    "page_num": 48,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n46\npolicies and arrangements for the final disposal of nuclear \nwaste and spent fuel.\u00a0(38)\nBulgaria\nSince 2019, Bulgaria has been engaged in a\u00a0programme to \ndiversify its supplies of fresh nuclear fuel. Its activities as \npart of this programme continued during the reporting period \nin accordance with the contract signed in 2022 between \nKozloduy NPP and Westinghouse Electric Sweden AB for \nthe supply of fresh nuclear fuel for Unit 5 of the Kozloduy \np",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0048.jpg"
+  },
+  {
+    "id": 48,
+    "doc_name": "ESA_Report",
+    "page_num": 49,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n47\nin the national strategic energy plans. The IRRS mission was \nsupported by an IAEA ARTEMIS review mission in October, which \nstated that Czechia had established a\u00a0solid basis for the safe \nand responsible management of radioactive waste and spent \nfuel. The ARTEMIS team also provided some recommendations \nand suggestions on both the plans for a\u00a0 deep geological \nrepository and ensuring readiness for a\u00a0potential expansion/\nprolongation of",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0049.jpg"
+  },
+  {
+    "id": 49,
+    "doc_name": "ESA_Report",
+    "page_num": 50,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n48\n\u2022\t A major training plan for nuclear jobs is launched.\nIn June, a\u00a0law aiming at accelerating the construction of new \nnuclear facilities near existing nuclear sites was promulgated. \nThe law will allow for the reduction of the time lapse \nrelated to administrative procedures and simplify them, by \ncentralizing the authorizations necessary to the construction \nand anticipating non-nuclear preliminary works.\nIn September, the Minister for Energy Trans",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0050.jpg"
+  },
+  {
+    "id": 50,
+    "doc_name": "ESA_Report",
+    "page_num": 51,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n49\nIn the area of nuclear-fuel diversification and security \nof fuel supply, the Hungarian Ministry of Energy signed \na\u00a0Memorandum of Understanding with Framatome of France \non establishing a\u00a0\u2018strategic nuclear relationship\u2019, which could \nenable the use of French fuel in the Paks NPP in the future.\n Italy\nIn September 2023, the Ministry of the Environment and \nEnergy Security (MASE)\u00a0\u2013 in line with government policy and \nthe strategy indicat",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0051.jpg"
+  },
+  {
+    "id": 51,
+    "doc_name": "ESA_Report",
+    "page_num": 52,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n50\nfor the NPP; (iii) a\u00a0 location decision to build the facility in \nLubiatowo-Kopalino in Choczewo, Pomerania; and (iv) the \nsigning of an engineering services contract between Polskie \nElektrownie (PEJ) and the Westinghouse-Bechtel consortium.\nA programme to modernise the MARIA research reactor \nlocated outside Warsaw was launched in 2023 and will be \nfinalised by 2027. The aim is to strengthen this research \nreactor and ensure it operates safely unt",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0052.jpg"
+  },
+  {
+    "id": 52,
+    "doc_name": "ESA_Report",
+    "page_num": 53,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n51\nIn line with the ESA\u2019s diversification policy, Slovensk\u00e9 elektr\u00e1rne, \na\u00a0 Slovakian electricity utility, signed a\u00a0 memorandum of \nunderstanding with Framatome of France in May and \na\u00a0contract with Westinghouse in August to supply nuclear fuel \nfor VVER 440 units.\nAs part of its preparations for a\u00a0new NPP project (up to 1\u00a0200 \nMW), company JESS submitted a\u00a0siting licence application for \nthe location of its New Nuclear Source Project in Ja",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0053.jpg"
+  },
+  {
+    "id": 53,
+    "doc_name": "ESA_Report",
+    "page_num": 54,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n52\nintroduced, and legislation has been revised to remove the \nlimit on the number of reactors in the country or restricting \nnuclear power only to existing sites.\nSweden also conducted studies in 2023 to examine the \nfeasibility of extending the life of its six operating NPPs to up \nto 80 years.\nSweden\u2019s radioactive waste-management company applied \nto the Swedish Radiation Safety Authority in 2023 to extend \nthe capacity of the existing final reposit",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0054.jpg"
+  },
+  {
+    "id": 54,
+    "doc_name": "ESA_Report",
+    "page_num": 55,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n53\nAround the world, over \n10\u00a0000 hospitals rely on \napproximately 100 distinct \nnuclear-medicine procedures, \nconducting close to 49 \nmillion medical interventions \nannually. In the EU, more \nthan 1\u00a0500 nuclear-medicine \nfacilities treat roughly 10 \nmillion patients each year.\nNuclear research reactors are the principal source of \nradioisotopes, although alternative non-fission technologies \nlike cyclotrons and accelerators are also being ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0055.jpg"
+  },
+  {
+    "id": 55,
+    "doc_name": "ESA_Report",
+    "page_num": 56,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n54\nrestarts of the HFR research reactor in the Netherlands. \nThe causes for the delays were: (i) the detection in May of \nincreased water leakage from the reactor pool, collected in \ndesignated tanks; and (ii) repairs in August-September due to \na\u00a0defect in one of the heat exchangers.\nIn September, the ERT dealt with the delay in operations of the \nSAFARI research reactor in South Africa, which encountered \ntechnical issues following its restart from p",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0056.jpg"
+  },
+  {
+    "id": 56,
+    "doc_name": "ESA_Report",
+    "page_num": 57,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n55\nConversion of high-performance research \nreactors\nBuilding on the outcome of the Heracles-CP\u00a0\n(46) and \nLEU-FOREvER\u00a0(47) projects, the EU-Qualify\u00a0(48) project continued \nin 2023. Coordinated by the Belgian Nuclear Research Centre \n(SCK-CEN) and involving five partners, the project focused \non the qualification of three particular types of fuels: (i)\u00a0the \ndispersed U-Mo fuels; (ii)\u00a0 the monolithic U-Mo fuels; and \n(iii)\u00a0the high-loaded di",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0057.jpg"
+  },
+  {
+    "id": 57,
+    "doc_name": "ESA_Report",
+    "page_num": 58,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n56\n\u2022\t the creation of an online platform dedicated to facilitating \nthe optimised use of research reactors across Europe;\n\u2022\t the formulation of recommendations for planning the \nrefurbishment of existing research reactors or constructing \nnew ones.\nSECURE\nIn 2023, work continued on the \u2018Strengthening the European \nChain of sUpply for next-generation medical RadionuclidEs\u2019 \n(SECURE)\u00a0 (54) project, which began in 2022. The ambition \nof the SECURE consort",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0058.jpg"
+  },
+  {
+    "id": 58,
+    "doc_name": "ESA_Report",
+    "page_num": 59,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n57\nfrom a\u00a0commercial nuclear power reactor for the first time, at \nBruce Power\u2019s Unit 7. Like Cernavod\u0103, Bruce Power\u2019s Unit 7 is \na\u00a0CANDU pressurised heavy-water reactor.\nIn December, Framatome and Global Morpho Pharma \nannounced plans to work together on the development of \nhigh-capacity technology for the purification of medical \nradioisotope non-carrier-added Lu-177. Global Morpho \nPharma has developed a\u00a0 patented technology to separate ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0059.jpg"
+  },
+  {
+    "id": 59,
+    "doc_name": "ESA_Report",
+    "page_num": 60,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n58\nProduction of medical radioisotopes in \nCANDU reactors\nIn September, Laurentis Energy Partners (LEP), a\u00a0subsidiary \nof Ontario Power Generation (OPG) announced that it \nwill collaborate with Romania\u2019s nuclear energy utility, \nS.N. Nuclearelectricia SA (SNN): (i) on the production of \nmedical isotopes at the Cernavod\u0103 NPP; and (ii) to explore \nthe possibility of heavy-water production in Romania. The \nannouncement follows an announcement by Canada\u2019s ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0060.jpg"
+  },
+  {
+    "id": 60,
+    "doc_name": "ESA_Report",
+    "page_num": 61,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "3 .  O v e r v i e w  o f  E U  d e v e l o p m e n t s\n59\nIRE conversion\nIn March, the Institute for Radioelements (IRE) in Belgium \nannounced the complete conversion of its production process \nto LEU. The IRE thus definitively marked its contribution to \nthe international commitment to put an end to the civil use \nof highly-enriched uranium for the production of medical \nisotopes, making it possible to fulfil a\u00a0Joint Statement issued \nby the governments of Belgium, France, the Netherlands, \nan",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0061.jpg"
+  },
+  {
+    "id": 61,
+    "doc_name": "ESA_Report",
+    "page_num": 62,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n60\n4. World market for nuclear fuels \nin 2023\n60\t Statement on Civil Nuclear Fuel Cooperation Between the United States, Canada, France, Japan, and the United Kingdom: https://www.energy.gov/articles/statement-\ncivil-nuclear-fuel-cooperation-between-united-states-canada-france-japan-and.\n61\t Prohibiting Russian Uranium Imports Act: https://www.congress.gov/118/bills/hr1042/BILLS-118hr1042rh.pdf. On 30 April 2024, the bill also passed the US Senate by \n",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0062.jpg"
+  },
+  {
+    "id": 62,
+    "doc_name": "ESA_Report",
+    "page_num": 63,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "4 .  W o r l d  m a r k e t  f o r  n u c l e a r  f u e l s  i n  2 0 2 3\n61\nexpenditure, the conversion market can be expected to remain \ntight in the short to medium term, with significant competition \nto secure fuel services under long-term contracts.\nAs a\u00a0 result of energy security concerns and in the face of \npossible trade restrictions, customers are also looking at \nlong-term trusted supplies in the enrichment segment. As \na\u00a0result, enrichment capacity expansions have been initiated \nin ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0063.jpg"
+  },
+  {
+    "id": 63,
+    "doc_name": "ESA_Report",
+    "page_num": 64,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n62\nTable 6. Natural uranium production in 2022 (compared to 2021, in tonnes of uranium equivalent).\nRegion/country\nProduction 2022\nShare in 2022 (%)\nProduction \n2021\nShare in 2021 (%)\nChange \n2021/2022 (%)\nKazakhstan\n21\u00a0227\n43.4%\n21\u00a0819\n45.6%\n-2.7%\nCanada\n7\u00a0351\n15.0%\n4\u00a0693\n9.8%\n56.6%\nNamibia\n5\u00a0613\n11.5%\n5\u00a0753\n12.0%\n-2.4%\nAustralia\n4\u00a0087\n8.4%\n4\u00a0192\n8.8%\n-2.5%\nUzbekistan\n3\u00a0300\n6.7%\n3\u00a0520\n7.4%\n-6.3%\nRussia\n2\u00a0508\n5.1%\n2\u00a0635\n5.5%\n-4.8%\nNiger\n2\u00a0020\n4.1%\n2\u00a024",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0064.jpg"
+  },
+  {
+    "id": 64,
+    "doc_name": "ESA_Report",
+    "page_num": 65,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "4 .  W o r l d  m a r k e t  f o r  n u c l e a r  f u e l s  i n  2 0 2 3\n63\n4.2. Secondary sources\nAs with other energy minerals, imbalances between demand \nfor uranium and primary production are traditionally bridged \nthrough inventory drawdowns, which can include commercial \nor government-held inventories. In the case of uranium, such \nsecondary sources may\u00a0\u2013 depending on economic factors\u00a0\u2013 \nalso include depleted uranium upgrades, or natural uranium \nsaved by uranium enrichers by means of un",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0065.jpg"
+  },
+  {
+    "id": 65,
+    "doc_name": "ESA_Report",
+    "page_num": 66,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n64\nThe Metropolis Works plant, with a\u00a0nominal capacity of 15\u00a0000 \ntU, operated until 2014 at only 7\u00a0000 tU on economic grounds \nand was placed in a\u00a0\u2018ready idle\u2019 state in 2017 and restarted in \n2023. While no decision has been taken, it has been reported \nthat the former capacity could be reinstated, and option for \na\u00a0capacity increase to 10\u00a0000 tU by 2028 is being considered.\nOther noteworthy developments in 2023 included a\u00a0 UK \ngovernment match-funded",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0066.jpg"
+  },
+  {
+    "id": 66,
+    "doc_name": "ESA_Report",
+    "page_num": 67,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "4 .  W o r l d  m a r k e t  f o r  n u c l e a r  f u e l s  i n  2 0 2 3\n65\nFigure 14. Monthly spot and long-term SWU prices (in USD)\nSpot SWU price\nLong-term SWU price\n$50,00\n$60,00\n$70,00\n$80,00\n$90,00\n$100,00\n$110,00\n$120,00\n$130,00\n$140,00\n$150,00\n$160,00\n$170,00\nJan 22\nFeb 22\nMar 22\nApr 22\nMay 22\nJun 22\nJul 22\nAug 22\nSep 22\nOct 22\nNov 22\nDec 22\nJan 23\nFeb 23\nMar 23\nApr 23\nMay 23\nJun 23\nJul 23\nAug 23\nSep 23\nOct 23\nNov 23\nDec 23\nThis market price information is provided with the permission ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0067.jpg"
+  },
+  {
+    "id": 67,
+    "doc_name": "ESA_Report",
+    "page_num": 68,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n66\nThese developments are all driving change in the structure of \nthe uranium enrichment industry and associated segments.\nThe year saw the first delivery of HALEU produced at the \ncentrifuge plant in Piketon, Ohio, with Centrus expected to \nembark on a\u00a0second phase for a\u00a0full year of HALEU production \nat a\u00a0rate of 900\u00a0kg/year. However, delivery has been impacted \nby shortages of 5B cylinders, focusing renewed attention on \nthe logistics of HALEU produ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0068.jpg"
+  },
+  {
+    "id": 68,
+    "doc_name": "ESA_Report",
+    "page_num": 69,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "4 .  W o r l d  m a r k e t  f o r  n u c l e a r  f u e l s  i n  2 0 2 3\n67\n2023 also saw Framatome announce steps to restart the \nmanufacture of fuel using enriched reprocessed uranium \n(URE 15 ppb) by submitting an application for an extended \nlicence to the national safety authority. According to earlier \nFramatome statements, corresponding production at its plant \nin Romans-sur-Is\u00e8re could double in volume from 2025.\nAlso, at Romans-sur-Is\u00e8re, Framatome\u2019s CERCA Research \nand Innovation Lab",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0069.jpg"
+  },
+  {
+    "id": 69,
+    "doc_name": "ESA_Report",
+    "page_num": 70,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n68\nThe Dutch central organisation for radioactive waste (Covra) \nannounced the construction of a\u00a0new multifunctional storage \nbuilding (MOG) for low- and intermediate-level waste.\nEDF Energy announced the successful completion of the \ndefueling of the first of two reactors at the Hunterston \nB\u00a0advanced gas-cooled reactor (AGR) nuclear power plant in \nthe UK.\nSwiss authorities agreed that submission of the 2021 waste \ndisposal programme by the national ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0070.jpg"
+  },
+  {
+    "id": 70,
+    "doc_name": "ESA_Report",
+    "page_num": 71,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "5 .  K e y  a c h i e v e m e n t s\n69\n5. Key achievements\n64\t Treaty establishing the European Atomic Energy Community (consolidated version published in the Official Journal of the European Union, 2016/C 203/1).\n65\t Laid down by Council Decision of 12 February 2008 establishing Statutes for the Euratom Supply Agency (2008/114/EC, Euratom).\n66\t \u2018Towards the secure supply of radioisotopes for medical use in the EU\u2019\u00a0\u2013 3053rd Employment, Social Policy Health and Consumer Affairs Council meeting, 6",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0071.jpg"
+  },
+  {
+    "id": 71,
+    "doc_name": "ESA_Report",
+    "page_num": 72,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n70\nAdvisory Committee\nAt its in-person meeting in April 2023, the Advisory Committee \ndelivered its opinion on ESA\u2019s 2022 draft annual report and \nexamined the short- to long-term security of the supply \nsituation as presented by the Agency and the Commission. \nESA provided an update on the security of supply of medical \nradioisotopes in the EU, presented its line on contracts with \nunreliable suppliers and announced that it had started \npreparing a\u00a0fi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0072.jpg"
+  },
+  {
+    "id": 72,
+    "doc_name": "ESA_Report",
+    "page_num": 73,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "5 .  K e y  a c h i e v e m e n t s\n71\nTable 9. Contracts by type in 2023\nType of contract (*)\n2023\nNatural uranium (**)\n39\nPurchase/sale by EU utilities/end users\n23\nMultiannual\n11\nSpot\n12\nPurchase/sale between EU producers/\nintermediaries\n0\nMultiannual\n0\nSpot\n0\nExchanges and loans\n0\nAmendments\n16\nSpecial fissile materials\n50\nNew contracts\n27\nPurchase by an EU utility/end user\n18\nSale by an EU utility/end user\n4\nPurchase/sale between two EU utilities/\nend users\n0\nPurchase/sale other\n4\nExchanges",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0073.jpg"
+  },
+  {
+    "id": 73,
+    "doc_name": "ESA_Report",
+    "page_num": 74,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n72\nIn this respect, ESA produced comprehensive statistical \nreports on nuclear market trends. These were based on data \nfrom contracts that the Agency concluded or acknowledged, \ninformation obtained from EU utilities through the annual \nsurvey at the end of 2022, and on market data from various \nsources. These findings are supplemented by insights into \nmarket developments gathered from specialised media, \nstakeholders and open sources.\nESA pursued it",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0074.jpg"
+  },
+  {
+    "id": 74,
+    "doc_name": "ESA_Report",
+    "page_num": 75,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "5 .  K e y  a c h i e v e m e n t s\n73\nESA continued to monitor \nthe impact of geopolitical \ndevelopments in the EU and \nupdate its analysis of the \ncurrent and future conversion \nand enrichment capacity \nworldwide.\nAnnual Report 2022\nIn its 2022 annual report, ESA gave an overview of its own \nactivities and developments in the nuclear fuel markets and \nnuclear energy, both in the EU and worldwide.\nAs in previous years, ESA conducted a\u00a0survey of EU nuclear \npower operators in 2023. The survey pr",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0075.jpg"
+  },
+  {
+    "id": 75,
+    "doc_name": "ESA_Report",
+    "page_num": 76,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n74\n5.2.4. Supply of medical \nradioisotopes\nWith the EU being dependent on Russian production of critical \nstable isotopes and some radioisotopes, security of supply \nchallenges were experienced in the supply chain of medical \nradioisotopes essential for nuclear medicine.\nThe supply of precursor material to produce medical \nradioisotopes remains a\u00a0 particular concern. The EU is \ndependent on Russia for the enrichment of stable isotopes \nneeded to produc",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0076.jpg"
+  },
+  {
+    "id": 76,
+    "doc_name": "ESA_Report",
+    "page_num": 77,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "5 .  K e y  a c h i e v e m e n t s\n75\nIn 2023, the Observatory continued its close cooperation with \nthe NMEU\u2019s Security of Supply Workgroup on the uninterrupted \nsupply of Mo- 99/Tc-99m and Iodine-131 (I-131). Following \na\u00a0Mo-99/I-131 production disruption and outage of several \nreactors, the Agency ensured a\u00a0 steady flow of information \nfrom the NMEU\u2019s Emergency Response Team to various \nstakeholder groups, including the Council Working Party on \nAtomic Questions and the Health Security Commi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0077.jpg"
+  },
+  {
+    "id": 77,
+    "doc_name": "ESA_Report",
+    "page_num": 78,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n76\nIn 2023, in cooperation \nwith the US and the \nEuratom Member States \nconcerned, ESA reviewed \nprogress in implementing \nthe Memorandum of \nUnderstanding with the US \nDepartment of Energy on the \nexchange of HEU.\n5.2.5. Cooperation with \nstakeholders and partners\u00a0\nThroughout 2023, ESA continued contacts with EU authorities, \nutilities, industry and nuclear organisations to strengthen \nthe security of supply of nuclear materials in light of the \nRussi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0078.jpg"
+  },
+  {
+    "id": 78,
+    "doc_name": "ESA_Report",
+    "page_num": 79,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "5 .  K e y  a c h i e v e m e n t s\n77\nIn September, ESA attended the 2023 World Nuclear Symposium \nin London. It met nuclear industry, utilities and emerging \nEU market participants, providing insights into the market \nsituation, learning about market developments and exchanging \ninformation on existing and future supply challenges.\nIn December 2023, ESA attended the conference \u2018The EU as \na\u00a0Regional International Organisation\u2019 organised by the Asser \nInstitute and the Amsterdam Centre for Euro",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0079.jpg"
+  },
+  {
+    "id": 79,
+    "doc_name": "ESA_Report",
+    "page_num": 80,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n78\n6. Management\n79\t Article 54 of the Euratom Treaty.\n80\t Treaty establishing the European Atomic Energy Community (OJ L\u00a027 6/12/1958 p534).\n81\t Regulation (EU, Euratom) 2018/1046 on the financial rules applicable to the general budget of the Union; Article 68 of the EU Financial Regulation stipulates its \napplicability to the implementation of the budget for ESA.\n82\t Commission Decision C(2022) 9491 of 14.12.2022.\n83\t Commission Decision C(2023) 5332",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0080.jpg"
+  },
+  {
+    "id": 80,
+    "doc_name": "ESA_Report",
+    "page_num": 81,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "6 .  M a n a g e m e n t\n79\n\u2022\t participation in conferences;\n\u2022\t subscriptions to nuclear market media and data sources;\n\u2022\t ESA publications and communication activities.\nIn-kind contribution from the \nCommission\nA significant proportion of ESA\u2019s administrative expenses \nis covered directly by the European Commission budget, \nincluding salaries, premises, infrastructure, training, and some \nIT services and equipment. In an internal estimate for 2023, \nthe salaries of ESA staff were calculated at ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0081.jpg"
+  },
+  {
+    "id": 81,
+    "doc_name": "ESA_Report",
+    "page_num": 82,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n80\n6.2. Human resources\nHuman resources\n2023\nNumber of officials (or \ntemporary agents)\nAuthorised\u00a0(84)\nActually filled as of \n31.12.2023\nEffective throughout the year\nAdministrators (AD)\n7\n7\n7.8\nAssistants (AST)\n10\n7\n6.3\nAssistants/secretarial (AST/SC)\n2\n2\nTotal\n17\n16\n16.1\n84\t Establishment plan under the EU General Budget 2023 OJ L58, 23.2.2023 p.1156, footnote (5).\nStaff allocation\nESA staff are Commission civil servants (officials) and the \nnumber ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0082.jpg"
+  },
+  {
+    "id": 82,
+    "doc_name": "ESA_Report",
+    "page_num": 83,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "6 .  M a n a g e m e n t\n81\nnotification follow-up, visualizing and monitoring internal \nprocesses, managing and processing events, and monitoring \nstatuses and notifications. It also seeks to enhance document \nand submission forms integration, bolster security measures, \nand restrict access based on business and hierarchical \nroles. Additionally, a\u00a0key objective is to incorporate reusable \nsolutions and components into the system.\nSecurity\nThe data and records that have been entrusted to ESA du",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0083.jpg"
+  },
+  {
+    "id": 83,
+    "doc_name": "ESA_Report",
+    "page_num": 84,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n82\nthe reliability of the annual accounts and the legality and \nregularity of the underlying transactions.\nESA acknowledges ECA\u2019s observations and implements all \nnecessary corrective measures. It also takes account of any \ncross-cutting observations accompanying the annual report of \nthe EU Agencies.\nECA has approved the Agency\u2019s accounts for the financial year \n2022 and issued an unqualified opinion on both the accounts \nand the legality and regulari",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0084.jpg"
+  },
+  {
+    "id": 84,
+    "doc_name": "ESA_Report",
+    "page_num": 85,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "6 .  M a n a g e m e n t\n83\nin its upcoming Phases 2 and 3. This includes the introduction \nof an internal workflow to streamline the handling of contract \ninformation, as well as the creation of a\u00a0 portal for market \nparticipants to digitally exchange contracts and data with the \nAgency, thereby enhancing processes and providing benefits \nfor utilities companies and industry.\nFurthermore, ESA has improved the effectiveness of its \naccounting and financial obligations by sharing the accounting \n",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0085.jpg"
+  },
+  {
+    "id": 85,
+    "doc_name": "ESA_Report",
+    "page_num": 86,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n84\nContact information\nESA address for normal correspondence and registered letters\nEuropean Commission\nEURATOM SUPPLY AGENCY\nEuroforum Building\nL-2920 Luxembourg\nLUXEMBOURG\nESA address for express delivery companies or messengers\nEuropean Commission\nEuratom Supply Agency\nMERCIER Building\u00a0\u2013 To the attention of \u201cTRI CENTRAL\u201d (Phone: +352\u00a04301\u00a044442)\n2, rue Mercier\nL-2144 Luxembourg\nLUXEMBOURG\nOffice address\nComplexe Euroforum\n1, rue Henri M. Schnadt\nL-2",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0086.jpg"
+  },
+  {
+    "id": 86,
+    "doc_name": "ESA_Report",
+    "page_num": 87,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n85\nAnnexes\nAnnex\u00a01\nEU-27 gross and net requirements (quantities in tU \nand tSW)\n(A) 2024-2033\nYear\nNatural uranium\nSeparative work\nGross requirements\nNet requirements\nGross requirements\nNet requirements\n2024\n11\u00a0896\n10\u00a0206\n10\u00a0192\n8\u00a0950\n2025\n13\u00a0291\n10\u00a0967\n11\u00a0308\n9\u00a0772\n2026\n13\u00a0479\n11\u00a0557\n11\u00a0238\n9\u00a0504\n2027\n12\u00a0693\n10\u00a0816\n10\u00a0556\n8\u00a0872\n2028\n12\u00a0442\n10\u00a0269\n10\u00a0777\n8\u00a0948\n2029\n12\u00a0850\n10\u00a0309\n11\u00a0165\n8\u00a0995\n2030\n11\u00a0626\n8\u00a0874\n9\u00a0964\n7\u00a0546\n2031\n12\u00a0156\n9\u00a0449\n10\u00a0257\n7\u00a0778\n2032\n12\u00a0479\n9\u00a0792\n10\u00a0385\n7\u00a0912",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0087.jpg"
+  },
+  {
+    "id": 87,
+    "doc_name": "ESA_Report",
+    "page_num": 88,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n86\nAnnex 2\nFuel loaded into EU-28 reactors and deliveries of \nfresh fuel under purchasing contracts\nYear\nFuel loaded\nDeliveries\nLEU (tU)\nFeed\nequivalent (tU)\nEnrichment \nequivalent (tSW)\nNatural U\u00a0(tU)\n% spot\nEnrichment \n(tSW)\n1980\n9\u00a0600\n8\u00a0600\n(*)\n1981\n9\u00a0000\n13\u00a0000\n10.0\n1982\n10\u00a0400\n12\u00a0500\n< 10.0\n1983\n9\u00a0100\n13\u00a0500\n< 10.0\n1984\n11\u00a0900\n11\u00a0000\n< 10.0\n1985\n11\u00a0300\n11\u00a0000\n11.5\n1986\n13\u00a0200\n12\u00a0000\n9.5\n1987\n14\u00a0300\n14\u00a0000\n17.0\n1988\n12\u00a0900\n12\u00a0500\n4.5\n1989\n15\u00a0400\n13",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0088.jpg"
+  },
+  {
+    "id": 88,
+    "doc_name": "ESA_Report",
+    "page_num": 89,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n87\n2012 (**)\n2\u00a0271\n15\u00a0767\n11\u00a0803\n18\u00a0639\n3.8\n12\u00a0724\n2013 (**)\n2\u00a0343\n17\u00a0175\n12\u00a0617\n17\u00a0023\n7.1\n11\u00a0559\n2014 (**)\n2\u00a0165\n15\u00a0355\n11\u00a0434\n14\u00a0751\n3.5\n12\u00a0524\n2015 (**)\n2\u00a0231\n16\u00a0235\n11\u00a0851\n15\u00a0990\n5.0\n12\u00a0493\n2016 (**)\n2\u00a0086\n14\u00a0856\n11\u00a0120\n14\u00a0325\n3.1\n10\u00a0775\n2017 (**)\n2\u00a0232\n16\u00a0084\n12\u00a0101\n14\u00a0312\n3.8\n10\u00a0862\n2018 (**)\n1\u00a0763\n15\u00a0912\n13\u00a0580\n12\u00a0835\n5.0\n10\u00a0899\n2019 (**)\n2\u00a0129\n14\u00a0335\n10\u00a0880\n12\u00a0835\n9.6\n12\u00a0912\n2020 (**)\n1\u00a0908\n13\u00a0124\n9\u00a0988\n12\u00a0592\n3.0\n11\u00a0224\n2021 (**)\n2\u00a0197\n15\u00a0401\n11\u00a0588\n11\u00a0975\n4\n10\u00a0290\n2022 (",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0089.jpg"
+  },
+  {
+    "id": 89,
+    "doc_name": "ESA_Report",
+    "page_num": 90,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n88\nAnnex 3 \nESA average prices for natural uranium\nYear\nMultiannual contracts\nSpot contracts\nNew multiannual contracts\nExchange \nrate\nEUR/kgU\nUSD/lb\u00a0U\u2083O\u2088\nEUR/kgU\nUSD/lb\u00a0U\u2083O\u2088\nEUR/kgU\nUSD/lb\u00a0U\u2083O\u2088\nEUR/USD\n1980\n67.20\n36.00\n65.34\n35.00\n1.39\n1981\n77.45\n33.25\n65.22\n28.00\n1.12\n1982\n84.86\n32.00\n63.65\n24.00\n0.98\n1983\n90.51\n31.00\n67.89\n23.25\n0.89\n1984\n98.00\n29.75\n63.41\n19.25\n0.79\n1985\n99.77\n29.00\n51.09\n15.00\n0.76\n1986\n81.89\n31.00\n46.89\n17.75\n0.98\n1987\n73.50\n32.50",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0090.jpg"
+  },
+  {
+    "id": 90,
+    "doc_name": "ESA_Report",
+    "page_num": 91,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n89\n2013\n85.19\n43.52\n78.24\n39.97\n84.66\n43.25\n1.33\n2014\n78.31\n40.02\n74.65\n38.15\n93.68\n47.87\n1.33\n2015\n94.30\n40.24\n88.73\n37.87\n88.53\n37.78\n1.11\n2016\n86.62\n36.88\n88.56\n37.71\n87.11\n37.09\n1.11\n2017\n80.55\n35.00\n55.16\n23.97\n80.50\n34.98\n1.13\n2018\n73.74\n33.50\n44.34\n20.14\n74.19\n33.70\n1.18\n2019\n79.43\n34.20\n55.61\n23.94\n80.00\n34.45\n1.12\n2020\n71.37\n31.36\n(***)\n(***)\n75.51\n33.17\n1.14\n2021\n89.00\n40.49\n(***)\n(***)\n92.75\n42.19\n1.18\n2022\n101.28\n41.02\n(137.26)\n(55.59)\n76.19\n30.86\n1.05\n2023\n115.79\n48.16",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0091.jpg"
+  },
+  {
+    "id": 91,
+    "doc_name": "ESA_Report",
+    "page_num": 92,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n90\nAnnex\u00a04\nPurchases of natural uranium by EU utilities, by \norigin, 2014-2023 (tU)\nCountry\n2014\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\nCanada\n1\u00a0855\n2\u00a0845\n2\u00a0946\n4\u00a0099\n3\u00a0630\n1\u00a0485\n2\u00a0312\n1\u00a0714\n2\u00a0578\n4\u00a0802\nRussia\n2\u00a0649\n4\u00a0097\n2\u00a0765\n2\u00a0192\n1\u00a0759\n2\u00a0543\n2\u00a0545\n2\u00a0358\n1\u00a0980\n3\u00a0419\nKazakhstan\n3\u00a0941\n2\u00a0949\n2\u00a0261\n2\u00a0064\n1\u00a0754\n2\u00a0518\n2\u00a0414\n2\u00a0753\n3\u00a0145\n3\u00a0061\nNiger\n2\u00a0171\n2\u00a0077\n3\u00a0152\n2\u00a0151\n2\u00a0067\n1\u00a0962\n2\u00a0555\n2\u00a0905\n2\u00a0975\n2\u00a0089\nNamibia\n325\n385\n504\n923\n1\u00a0046\n1\u00a0234\n481\n5\n2",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0092.jpg"
+  },
+  {
+    "id": 92,
+    "doc_name": "ESA_Report",
+    "page_num": 93,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n91\nAnnex 5\nUse of plutonium in MOX in the EU-28 and \nestimated natural uranium and separative work \nsavings\nYear\nkg Pu\nSavings\ntNatU\ntSW\n1996\n4\u00a0050\n490\n320\n1997\n5\u00a0770\n690\n460\n1998\n9\u00a0210\n1\u00a0110\n740\n1999\n7\u00a0230\n870\n580\n2000\n9\u00a0130\n1\u00a0100\n730\n2001\n9\u00a0070\n1\u00a0090\n725\n2002\n9\u00a0890\n1\u00a0190\n790\n2003\n12\u00a0120\n1\u00a0450\n970\n2004\n10\u00a0730\n1\u00a0290\n860\n2005\n8\u00a0390\n1\u00a0010\n670\n2006\n10\u00a0210\n1\u00a0225\n815\n2007\n8\u00a0624\n1\u00a0035\n690\n2008\n16\u00a0430\n1\u00a0972\n1\u00a0314\n2009\n10\u00a0282\n1\u00a0234\n823\n2010\n10\u00a0636\n1\u00a0276\n851\n2011\n9\u00a0410\n824\n571\n2012\n10\u00a0334\n8",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0093.jpg"
+  },
+  {
+    "id": 93,
+    "doc_name": "ESA_Report",
+    "page_num": 94,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n92\nAnnex 6\nEU nuclear utilities that contributed to this report\n\u010cEZ, a.s.\nEDF\nENUSA Industrias Avanzadas, S.A., S.M.E\nEPZ\nFortum Power and Heat Oy\nIgnalina NPP\nKozloduy NPP Plc\nNuklearna elektrarna Kr\u0161ko, d.o.o.\nOskarshamn NPP (OKG)\nPaks NPP Ltd\nSlovensk\u00e9 elektr\u00e1rne, a.s.\nSocietatea Nationala Nuclearelectrica S.A.\nSynatom sa\nTeollisuuden Voima Oyj (TVO)\nVattenfall Nuclear Fuel AB",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0094.jpg"
+  },
+  {
+    "id": 94,
+    "doc_name": "ESA_Report",
+    "page_num": 95,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n93\nAnnex 7\nUranium suppliers to EU utilities\nBHP Billiton\nCameco Inc. USA\nCameco Marketing INC.\nItochu International Inc\nKazAtomProm\nMacquarie Bank Limited, London branch\nNUKEM GmbH\nOrano Cycle\nOrano Mining\nPeninsula\nRio Tinto Marketing Pte Ltd\nTenex (JSC Techsnabexport)\nTVEL\nUranium One\nUrenco Ltd",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0095.jpg"
+  },
+  {
+    "id": 95,
+    "doc_name": "ESA_Report",
+    "page_num": 96,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n94\nAnnex 8\nCalculation method for \nESA\u2019s average U\u2083O\u2088 \nprices\nESA price definitions\nTo provide reliable objective price information comparable \nwith previous years, only deliveries made to EU utilities or \ntheir procurement organisations under purchasing contracts \nare taken into account for calculating the average prices.\nIn the interest of market transparency, ESA calculates three \nuranium price indices on an annual basis:\n1.\t\nThe ESA spot U\u2083O\u2088 price",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0096.jpg"
+  },
+  {
+    "id": 96,
+    "doc_name": "ESA_Report",
+    "page_num": 97,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n95\nthe natural uranium component are also excluded from the \nprice calculation (e.g. uranium out of specification or enriched \nuranium priced per kg EUP without separation of the feed and \nenrichment components).\nData quality assessment\nESA compares the deliveries and prices reported to the data \ncollected when the contracts are concluded, taking into \naccount any subsequent updates. In particular, it compares \nthe actual deliveries to the \u2018maximum permitted deliveries\u2019 \nand option",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0097.jpg"
+  },
+  {
+    "id": 97,
+    "doc_name": "ESA_Report",
+    "page_num": 98,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n96\nAnnex 9 \nECA audit report 2022",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0098.jpg"
+  },
+  {
+    "id": 98,
+    "doc_name": "ESA_Report",
+    "page_num": 99,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n97",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0099.jpg"
+  },
+  {
+    "id": 99,
+    "doc_name": "ESA_Report",
+    "page_num": 100,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n98",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0100.jpg"
+  },
+  {
+    "id": 100,
+    "doc_name": "ESA_Report",
+    "page_num": 101,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n99",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0101.jpg"
+  },
+  {
+    "id": 101,
+    "doc_name": "ESA_Report",
+    "page_num": 102,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n100",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0102.jpg"
+  },
+  {
+    "id": 102,
+    "doc_name": "ESA_Report",
+    "page_num": 103,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n101",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0103.jpg"
+  },
+  {
+    "id": 103,
+    "doc_name": "ESA_Report",
+    "page_num": 104,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n102\nAnnex 10\nDeclaration of assurance",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0104.jpg"
+  },
+  {
+    "id": 104,
+    "doc_name": "ESA_Report",
+    "page_num": 105,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n103",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0105.jpg"
+  },
+  {
+    "id": 105,
+    "doc_name": "ESA_Report",
+    "page_num": 106,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n104",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0106.jpg"
+  },
+  {
+    "id": 106,
+    "doc_name": "ESA_Report",
+    "page_num": 107,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n105\nAnnex 11\nWork Programme 2024\nMission and Objectives\nIn line with the Euratom Treaty and its own Statutes, the \nmission of the Supply Agency of the European Atomic Energy \nCommunity (\u2018ESA\u2019) is to maintain regular and equitable supply \nof nuclear materials (ores, source material and special fissile \nmaterial) for all users in the Community.\nESA\u2019s strategic objective is the security of supply of nuclear \nmaterials, particularly nuclear fuel, for power and non-power \nuses, by means",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0107.jpg"
+  },
+  {
+    "id": 107,
+    "doc_name": "ESA_Report",
+    "page_num": 108,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n106\nfuel fabrication) and fuel design in the medium and long \nterm, as stressed and detailed in ESA\u2019s recommendations \nof its annual report 2021;\n2.\t\nfacilitate emergence of alternative sources of nuclear \nmaterials, nuclear fuel cycle services and fuel design \nwhere such sources are presently not available, in \nparticular for VVER reactors;\n3.\t\nExplore the potential development of the Small Modular \nReactors (SMR) / Advanced Modular Reactors (AMR) \nte",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0108.jpg"
+  },
+  {
+    "id": 108,
+    "doc_name": "ESA_Report",
+    "page_num": 109,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "A n n e x e s\n107\nc.\t mitigate risks related to transport and other issues \nrelated to the geopolitical situation,\nd.\t facilitate or ensure future supply of high-assay low-\nenriched uranium (HALEU) and related services for \nproduction of medical radioisotopes and as fuel for \nresearch reactors,\ne.\t contribute to the security of supply of a\u00a0 wide \nrange of radioisotopes, in particular through supply \nmonitoring and forecasting,\nf.\t\nfacilitate industry dialogue to address medical \nradioisotopes is",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0109.jpg"
+  },
+  {
+    "id": 109,
+    "doc_name": "ESA_Report",
+    "page_num": 110,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "E S A  \u2014  A N N U A L  R E P O R T  2 0 2 3\n108\nFigure 1. Reactor requirements for uranium and separative work in the EU (in tonnes\u00a0NatU or SWU).......................................................9\nFigure 2. Estimated future use of secondary sources...........................................................................................................................................................10\nFigure 3. Natural uranium equivalent feed contained in fuel loaded into EU reactors and na",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0110.jpg"
+  },
+  {
+    "id": 110,
+    "doc_name": "ESA_Report",
+    "page_num": 111,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "GETTING IN TOUCH WITH THE EU\nIn person\nAll over the European Union there are hundreds of Europe Direct centres. You can find the address of the centre \nnearest you online (european-union.europa.eu/contact-eu/meet-us_en).\nOn the phone or in writing\nEurope Direct is a service that answers your questions about the European Union. You can contact this service: \n\u2014\u2002 by freephone: 00 800 6 7 8 9 10 11 (certain operators may charge for these calls), \n\u2014\u2002 at the following standard number: +32 22999696, \n\u2014",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0111.jpg"
+  },
+  {
+    "id": 111,
+    "doc_name": "ESA_Report",
+    "page_num": 112,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/ESA_Report.pdf",
+    "text_snippet": "Euratom\nSupply\nAgency\nESA",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/ESA_Report_p0112.jpg"
+  },
+  {
+    "id": 112,
+    "doc_name": "WHO_Report",
+    "page_num": 1,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "HEALTH\nFOR ALL\nWorld \nHealth \nStatistics \n2023\nMonitoring \nhealth for the \nSDGs\nSustainable Development Goals",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0001.jpg"
+  },
+  {
+    "id": 113,
+    "doc_name": "WHO_Report",
+    "page_num": 2,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0002.jpg"
+  },
+  {
+    "id": 114,
+    "doc_name": "WHO_Report",
+    "page_num": 3,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "World \nHealth \nStatistics \n2023\nMonitoring \nhealth for the \nSDGs\nSustainable Development Goals\nHEALTH\nFOR ALL",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0003.jpg"
+  },
+  {
+    "id": 115,
+    "doc_name": "WHO_Report",
+    "page_num": 4,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "World health statistics 2023: monitoring health for the SDGs, Sustainable Development Goals\nISBN 978-92-4-007432-3 (electronic version)\nISBN 978-92-4-007433-0 (print version) \n\u00a9 World Health Organization 2023\nSome rights reserved. This work is available under the Creative Commons Attribution-NonCommercial-ShareAlike \n3.0 IGO licence (CC BY-NC-SA 3.0 IGO; https://creativecommons.org/licenses/by-nc-sa/3.0/igo). \nUnder the terms of this licence, you may copy, redistribute and adapt the work for non",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0004.jpg"
+  },
+  {
+    "id": 116,
+    "doc_name": "WHO_Report",
+    "page_num": 5,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Contents\nForeword\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdv\nAbbreviations and acronyms\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdvi\nIntroduction\u00a0\b............................................................................................................................................vii\nKe",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0005.jpg"
+  },
+  {
+    "id": 117,
+    "doc_name": "WHO_Report",
+    "page_num": 6,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0006.jpg"
+  },
+  {
+    "id": 118,
+    "doc_name": "WHO_Report",
+    "page_num": 7,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Foreword\nIn the two decades prior to the COVID-19 pandemic, \nthe world achieved remarkable advances in health. \nFrom 2000 to 2019, global life expectancy increased \nfrom 67 years to 73 years, due primarily to the fall \nin child and maternal mortality and the decline \nin incidence and mortality from many infectious \ndiseases. Expansions in access to health and related \nservices, including improvements in prevention and \ntreatment for noncommunicable diseases, was also \na significant factor.\nHow",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0007.jpg"
+  },
+  {
+    "id": 119,
+    "doc_name": "WHO_Report",
+    "page_num": 8,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Abbreviations and acronyms\nABR\t\nadolescent birth rates\nAIDS\t\nacquired immunodeficiency syndrome\nAMR\t\nantimicrobial resistance\nANC\t\nantenatal care\nARI\t\nacute respiratory infection\nARR\t\naverage annual rate of reduction\nART\t\nantiretroviral therapy\nAST\t\nantimicrobial susceptibility test\nATACH\t\nAlliance for Transformative Action on \nClimate Change and Health\nBSI\t\nbloodstream infection\nCOVID-19\t coronavirus disease 2019\nDALY\t\ndisability-adjusted life-year\nDTP3\t\ndiphtheria, tetanus toxoid and \npertus",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0008.jpg"
+  },
+  {
+    "id": 120,
+    "doc_name": "WHO_Report",
+    "page_num": 9,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Introduction\u00a0\nThe World health statistics report is the annual compilation of health and health-related indicators which has \nbeen published by the World Health Organization (WHO) since 2005. WHO\u2019s Division of Data, Analytics and \nDelivery for Impact produces this report in collaboration with WHO technical departments, and regional and \ncountry offices.\nThe 2023 edition reviews more than 50 health-related indicators from the Sustainable Development Goals \n(SDGs) and WHO\u2019s Thirteenth General Pr",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0009.jpg"
+  },
+  {
+    "id": 121,
+    "doc_name": "WHO_Report",
+    "page_num": 10,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Key messages\nSince the beginning of the millennium, the world has seen notable improvements in population health globally. \nAs child mortality halved, maternal mortality fell by a third, the incidence of many infectious diseases \u2013 \nincluding HIV, tuberculosis (TB) and malaria \u2013 dropped, and the risks from dying prematurely from NCDs \nand injuries declined, global life expectancy at birth rose from 67 years in 2000 to 73 years in 2019. These \nachievements are consistent with the progress made i",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0010.jpg"
+  },
+  {
+    "id": 122,
+    "doc_name": "WHO_Report",
+    "page_num": 11,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "To respond to these challenges, and to meet the SDG targets by 2030, it is crucial to scale up efforts and \naccelerate progress. Global, regional and national priorities should be set and interventions targeted to end \ndeaths from preventable injuries and deaths of mothers and children, to further postpone NCD deaths by \nlowering their underlying risk factors, and to increase equitable access to essential health services while \ncontaining the risks of facing catastrophic costs. It is critical to",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0011.jpg"
+  },
+  {
+    "id": 123,
+    "doc_name": "WHO_Report",
+    "page_num": 12,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0012.jpg"
+  },
+  {
+    "id": 124,
+    "doc_name": "WHO_Report",
+    "page_num": 13,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Key issues and \ntrends in global \nhealth\n01.",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0013.jpg"
+  },
+  {
+    "id": 125,
+    "doc_name": "WHO_Report",
+    "page_num": 14,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "T\nhe world\u2019s population experienced increased survival in recent \ntimes, with global life expectancy increasing since the 1950s \nup until 2019 (see Chapter 3 on building on past achievements \nto face future challenges in health). This trend reflected the \nepidemiological transition from an era characterized by high \nmortality in childhood and a high burden associated with infectious \ndiseases and maternal, perinatal and nutritional conditions, to an \nera with a high burden from NCDs. This chapte",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0014.jpg"
+  },
+  {
+    "id": 126,
+    "doc_name": "WHO_Report",
+    "page_num": 15,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "ratio plummeted to -0.04% (UI:\u00a0-1.6\u20131.1%) between 2016 \nand 2020, indicating stagnation. An estimated 287\u00a0000 \n(UI:\u00a0273\u00a0000\u2013343\u00a0000) women lost their lives due to largely \npreventable causes related to pregnancy and childbirth in \n2020 \u2013 approximately 800 women every day \u2013 equivalent to \n223\u00a0(UI:\u00a0202\u2013255) deaths per 100\u00a0000 live births that year.\nThe maternal mortality ratio levels, as well as the rates of \nprogress and slowdown, have been uneven across WHO regions \n(Figure\u00a01.1). The WHO South-E",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0015.jpg"
+  },
+  {
+    "id": 127,
+    "doc_name": "WHO_Report",
+    "page_num": 16,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.2 Maternal mortality ratio by country/area, 2020\nNot applicable\nNo data available\n<20\n20\u201399\n100\u2013299\n300\u2013499\n500\u2013999\n\u06fd\u044d\u044c\u044c\u044c\n(per 100 000 live births)\nMaternal mortality ratio\n0\n2000\n4000\n1000\nkm\nSource: Ref. (1).\nInterventions to prevent maternal deaths\nTo achieve the SDG target, an ARR of 11.6% is required globally \nbetween 2021 and 2030. This rate has rarely been achieved at \nthe national level over a prolonged period. However, as most \ncomplications that potentially lead to maternal de",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0016.jpg"
+  },
+  {
+    "id": 128,
+    "doc_name": "WHO_Report",
+    "page_num": 17,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.3 Trends in adolescent birth rates, by age group and WHO region, 2000\u20132022\nAdolescent girls, 15\u201319 years\n0\n20\n10\n60\n40\n100\n80\n140\n120\nBirth rate (per 1000 adolescent girls 15\u201319 years)\n2000\n2001\n2002\n2003\n2004\n2005\n2006\n2007\n2008\n2009\n2010\n2011\n2012\n2013\n2014\n2015\n2016\n2017\n2019\n2020\n2018\n2022\n2021\nAfrican Region\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern Paci\ufb01c Region\nGlobal\nAdolescent girls, 10\u201314 years\n0\n2\n1\n4\n3\n6\n5\n8\n7\n10\n9\nBir",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0017.jpg"
+  },
+  {
+    "id": 129,
+    "doc_name": "WHO_Report",
+    "page_num": 18,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Child mortality\n2\t Child mortality statistics are presented here with 90% uncertainty intervals.\nChild survival is an important marker of human development \n\u2013 it has been one of the main drivers of increasing global \nlife expectancy over the past 75\u00a0years. The international \ncommunity committed to reducing mortality among the \nyoungest children, setting the SDG target to reduce neonatal \nmortality (i.e.\u00a0mortality among newborn babies during the first \nmonth of life) by 2030 to at least as low as",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0018.jpg"
+  },
+  {
+    "id": 130,
+    "doc_name": "WHO_Report",
+    "page_num": 19,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.4 Trends in the global under-five mortality rate and neonatal mortality rate, 2000\u20132021\n \n0\n20\n10\n40\n30\n50\n60\n80\n70\n2000\n2005\n2010\n2015\n2021\nMortality rate (per 1000 live births)\nU5MR\nNMR\nARR: 4.0%\nARR: 3.2%\nARR: 2.7%\nARR: 2.2%\nNote: ARR = average annual rate of reduction; U5MR = under-five mortality rate; NMR = neonatal mortality rate.\nSource: Ref. (4).\nFigure\u00a01.5 Trends in neonatal deaths and post-neonatal under-five deaths, by WHO region, 2000\u20132021\n \n0\n4\n3\n2\n1\n6\n5\n7\n8\n10\n9\n2000\n2001\n",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0019.jpg"
+  },
+  {
+    "id": 131,
+    "doc_name": "WHO_Report",
+    "page_num": 20,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.6 Under-five mortality rate and neonatal mortality rate, by country/area, 2021\nNot applicable\nNo data available\n1\n12\n18\n29\n40\nNeonatal mortality rate\n(per 1000 live births)\n\u06fc\u044e\u0451\n\u044e\u0452\u0498\u0451\u044c\n\u0451\u044d\u0498\u0453\u0451\n\u06fb\u0453\u0451\nUnder-five mortality rate\n(per 1000 live births)\n0\n2000\n4000\n1000\nkm\nSource: Ref. (4).\nInterventions to prevent child deaths\nIf current trends continue \u2013 i.e. if the ARR of 2010\u20132021 remains \nconstant \u2013 54\u00a0countries will not meet the SDG target for U5MR \nand 63\u00a0countries will not meet the target f",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0020.jpg"
+  },
+  {
+    "id": 132,
+    "doc_name": "WHO_Report",
+    "page_num": 21,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box\u00a01.1 A \u201cfirst embrace\u201d after caesarean section in Viet Nam is saving \nnewborn lives (5) \nEfforts to improve outcomes for mothers and babies \nin Viet Nam have been increasingly complicated by an \naccelerating caesarean section rate, estimated at 29% \nnationally in 2022. Across Viet Nam, babies born by \ncaesarean section are routinely separated from their \nmothers and admitted to neonatal intensive care units \n(NICUs) for prolonged observation and are given infant \nformula. This often unneces",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0021.jpg"
+  },
+  {
+    "id": 133,
+    "doc_name": "WHO_Report",
+    "page_num": 22,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20221.2. NCDs and major \nrisk\u00a0factors\n3\t Unless otherwise noted, uncertainty intervals presented in this report represent 95% uncertainty intervals.\n4\t A DALY is a measure of the total burden of disease, taking into account both mortality and morbidity. DALYs for a disease or health condition are the sum of years of life lost (YLLs) due \nto premature mortality and years of healthy life lost due to disability (YLDs) as the result of prevalent cases of the disease or health condition in a population.",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0022.jpg"
+  },
+  {
+    "id": 134,
+    "doc_name": "WHO_Report",
+    "page_num": 23,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.7 Probability of dying from the four major NCDs* (ages 30\u201369 years), projection versus SDG target, WHO regions \nand global, 2000\u20132048\nProbability of dying between ages 30 and 69 years (%)\n5\n20\n15\n10\n25\n30\n2000\n2010\n2020\n2030\n2040\n2050\nAfrican Region\n2000\n2010\n2020\n2030\n2040\n2050\nRegion of the Americas\n2000\n2010\n2020\n2030\n2040\n2050\nEastern Mediterranean Region\n2000\n2010\n2020\n2030\n2040\n2050\nEuropean Region\n5\n20\n15\n10\n25\n30\n2000\n2010\n2020\n2030\n2040\n2050\nSouth-East Asia Region\n2000\n2010\n202",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0023.jpg"
+  },
+  {
+    "id": 135,
+    "doc_name": "WHO_Report",
+    "page_num": 24,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.8 Total alcohol consumption per capita (age 15 years or older), WHO regions and global, 2000\u20132019\n2000\n2005\n2010\n2015\n2019\n2000\n2005\n2010\n2015\n2019\n2000\n2005\n2010\n2015\n2019\n2000\n2005\n2010\n2015\n2019\n2000\n2005\n2010\n2015\n2019\n2000\n2005\n2010\n2015\n2019\n2000\n2005\n2010\n2015\n2019\nAfrican Region\nRegion of the \nAmericas\nEastern \nMediterranean \nRegion\nEuropean Region\nSouth-East Asia \nRegion\nWestern Paci\ufb01c \nRegion\nGlobal\n0\n4\n2\n10\n8\n6\n16\n14\n12\n18\n20\nLitres\nBoth sexes\nMale\nFemale\nSource: Ref. (8).\nTo",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0024.jpg"
+  },
+  {
+    "id": 136,
+    "doc_name": "WHO_Report",
+    "page_num": 25,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.9 Age-standardized prevalence of current tobacco use among persons aged 15 years or older, WHO regions and \nglobal, 2000\u20132020\n2000 2020\nAfrican Region\nRegion of the \nAmericas\nEastern \nMediterranean \nRegion\nEuropean Region\nSouth-East Asia \nRegion\nWestern Paci\ufb01c \nRegion\nGlobal\nFemale\n0\n20\n10\n50\n40\n30\n60\n70\nMale\n0\n20\n10\n50\n40\n30\n60\n70\nBoth sexes\n0\n20\n10\n50\n40\n30\n60\n70\nPrevalence (%)\n7.1\n2.8\n20.6\n11.3\n10.2\n4.2\n22.6\n17.4\n32.5\n11.3\n5.0\n2.8\n16.2\n7.8\n2000 2020\n2000 2020\n2000 2020\n2000 2020\n2000",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0025.jpg"
+  },
+  {
+    "id": 137,
+    "doc_name": "WHO_Report",
+    "page_num": 26,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.10 Age-standardized prevalence of obesity among adults (age 18 years or older), WHO regions and global, 1975\u20132016\nBoth sexes\nMale\nFemale\n0\n15\n10\n5\n20\n25\n35\n30\n1975\n1985\n1995\n2005\n2016\nAfrican Region\n1975\n1985\n1995\n2005\n2016\nRegion of the \nAmericas\n1975\n1985\n1995\n2005\n2016\nEastern Mediterranean \nRegion\n1975\n1985\n1995\n2005\n2016\nEuropean Region\n1975\n1985\n1995\n2005\n2016\nSouth-East Asia \nRegion\n1975\n1985\n1995\n2005\n2016\nWestern Paci\ufb01c  \nRegion\n1975\n1985\n1995\n2005\n2016\nGlobal\nPrevalence (%)\nSo",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0026.jpg"
+  },
+  {
+    "id": 138,
+    "doc_name": "WHO_Report",
+    "page_num": 27,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.11 Age-standardized prevalence of hypertension among adults (age 30\u201379 years), WHO regions and global, 1990\u20132019\nPrevalence (%)\n0\n20\n15\n10\n5\n30\n25\n40\n35\n50\n45\n1990\n2000\n2010\n2019\n1990\n2000\n2010\n2019\n1990\n2000\n2010\n2019\n1990\n2000\n2010\n2019\n1990\n2000\n2010\n2019\n1990\n2000\n2010\n2019\n1990\n2000\n2010\n2019\nBoth sexes\nMale\nFemale\nAfrican Region\nRegion of the \nAmericas\nEastern Mediterranean \nRegion\nEuropean Region\nSouth-East Asia \nRegion\nWestern Paci\ufb01c  \nRegion\nGlobal\nSource: Ref. (10).\nNCD preven",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0027.jpg"
+  },
+  {
+    "id": 139,
+    "doc_name": "WHO_Report",
+    "page_num": 28,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box\u00a01.2 Countering NCDs in Saudi Arabia\n1\t Saudi Arabia is actively engaged with WHO for data exchange and estimation of various health-related indicators. This commitment will be reflected in forthcoming estimates.\nLike most countries in the world, Saudi Arabia has seen \nrising incidence and prevalence of NCDs. Consequently, \nNCDs have become the leading causes of mortality \nand disability in the country (2,7), challenging not only \npopulation health but also the country\u2019s health care and \nsu",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0028.jpg"
+  },
+  {
+    "id": 140,
+    "doc_name": "WHO_Report",
+    "page_num": 29,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20221.3 Assessing the impact of \nthe COVID-19 pandemic, \n2020\u20132021\nSince the first cases of COVID-19 were reported around the \nworld more than three years ago, the pandemic has had an \nunprecedented impact on every country in the world. Up to \n11 of March 2023, there had been over 759\u00a0million confirmed \ncases of COVID-19 and nearly 6.9\u00a0million reported COVID-19 \ndeaths globally (Figure\u00a01.12) (22). However, the true toll of the \nCOVID-19 pandemic is significantly higher as it has indirectly \naffecte",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0029.jpg"
+  },
+  {
+    "id": 141,
+    "doc_name": "WHO_Report",
+    "page_num": 30,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "pandemic, reflecting the spread of the disease, the various \napproaches the regions and the countries took to curb the \npandemic, the availability of vaccines and disparities between \ncountries, differences and changes in testing regimes and \npolicies, the evolving practices in assignment of underlying \ncauses of deaths, and the changing nature of the COVID-19 virus.\nNevertheless, reported deaths due to COVID-19 generally \nunderestimate the true toll of the impact of COVID-19 on \nhuman mortality",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0030.jpg"
+  },
+  {
+    "id": 142,
+    "doc_name": "WHO_Report",
+    "page_num": 31,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Age and sex distributions in the excess \nmortality associated with the COVID-19 \npandemic\nWhile a total of 14.9\u00a0million estimated excess deaths was \nassociated with the COVID-19 pandemic between 2020 and \n2021, the age distribution of the COVID-19-related excess \nmortality shows that the pandemic disproportionally affected \nthe age group of 45\u00a0years and above (14.2\u00a0million or 95% of \nthe global excess deaths). While 0.7\u00a0million excess deaths \nwere observed in the age group of 25\u201344\u00a0years (5% of ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0031.jpg"
+  },
+  {
+    "id": 143,
+    "doc_name": "WHO_Report",
+    "page_num": 32,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.14 Crude versus age-standardized excess mortality rate per 100\u00a0000 population, WHO regions, 2020\u20132021\n-100\n0\n100\n200\n300\n400\n500\n-100\n0\n100\n200\n300\n400\n500\nAfrican Region\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern Paci\ufb01c Region\nAge-standardized excess death rate (per 100 000 population)\nCrude excess death (per 100 000 population)\nSource: Ref. (25).\nYears of life lost due to excess mortality \nassociated with the COVID-19 pandemic\nWh",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0032.jpg"
+  },
+  {
+    "id": 144,
+    "doc_name": "WHO_Report",
+    "page_num": 33,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.15 Excess deaths and years of life lost due to the COVID-19 pandemic, by age group and WHO region, 2020\u20132021\nExcess deaths\n-0.5\n0\n1.0\n0.5\n2.0\n3.0\n4.0\n1.5\n2.5\n3.5\nExcess death count (in millions)\n0\u201324\n25\u201334\n35\u201344\n45\u201354\n55\u201364\n>85\n75\u201384\n65\u201374\nAge group (years)\nAfrican Region\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern Paci\ufb01c Region\nYear of life lost due to excess deaths\n-20\n0\n20\n60\n100\n40\n80\nYears of life lost (in millions)\n0\u201324\n25\u201334\n",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0033.jpg"
+  },
+  {
+    "id": 145,
+    "doc_name": "WHO_Report",
+    "page_num": 34,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Globally, men have lost a total of 196.9\u00a0million life-years \u2013 42% \nmore than women who lost 140.0\u00a0million life-years. The age \ndistribution of YLL is similar among men and women at the \nglobal level where YLL in age groups between 45 and 74\u00a0years \naccount for around 70% of total YLL for both men and women. \nYLL in the oldest ages above 75\u00a0years among women are \nproportionally much higher at 21%, compared to just 15% for \nmen, reflecting a higher probability of survival to ages beyond \n75\u00a0years a",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0034.jpg"
+  },
+  {
+    "id": 146,
+    "doc_name": "WHO_Report",
+    "page_num": 35,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "refusal was highest in HICs. Within HICs, vaccine refusal was \nhigher among those with more than secondary education at \n50.7% (UI:\u00a040.5\u201360.7%) compared to those with no or primary \neducation at 42.8% (UI:\u00a031.2\u201349.0%). Vaccine hesitancy in HICs, \nhowever, was more prevalent among those with no or primary \neducation at 38.8% (UI:\u00a035.5\u201341.4%) compared to those with \nmore than secondary education at 33.1% (UI: 31.4\u201336.2%).\nCOVID-19 and global health in the coming \ndecades\nWith millions of excess de",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0035.jpg"
+  },
+  {
+    "id": 147,
+    "doc_name": "WHO_Report",
+    "page_num": 36,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20221.4 Climate change \nand\u00a0health\nClimate change is one of the greatest health challenges \nof the 21st century. As climatic conditions change, we are \nwitnessing more frequent and intensifying weather and climate \nevents, such as storms, extreme heat, floods, droughts and \nwildfires. These weather and climate hazards affect health \nboth directly and indirectly, increasing the risk of deaths, NCDs, \nthe emergence and spread of infectious diseases, and health \nemergencies. Climate change is also hav",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0036.jpg"
+  },
+  {
+    "id": 148,
+    "doc_name": "WHO_Report",
+    "page_num": 37,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "that climate change was projected to have a substantial adverse \nimpact on future mortality.\nSince 2015, WHO, the United Nations Framework Convention \non Climate Change (UNFCCC) Health and Climate Change \nCountry Profile project has worked with national governments \nto produce evidence-based summaries of country-specific \nclimate hazards and climate-sensitive health risks and to \ntrack policy responses (36). This supports countries in their \nefforts to develop locally relevant and actionable inf",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0037.jpg"
+  },
+  {
+    "id": 149,
+    "doc_name": "WHO_Report",
+    "page_num": 38,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Build better, more climate-resilient and \nenvironmentally sustainable health \nsystems\nBuilding climate-resilient and sustainable health systems \ninvolves a systematic and comprehensive approach to \nstrengthening all core functions of a health system so that it \ncan respond and adapt to the health risks of climate change. \nThe 2021 WHO Health and Climate Change Global Survey found \nthat approximately half of countries (48 out of 95) reported \nhaving conducted a climate change and health vulnerabi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0038.jpg"
+  },
+  {
+    "id": 150,
+    "doc_name": "WHO_Report",
+    "page_num": 39,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a01.17 Main barriers to implementation of national health and climate change plans or strategies, 2021\nInsu\ufb03cient \ufb01nance/budget\n70\n0\n10\n20\n30\n40\n50\n60\n70\n80\nPercentage of countries (%)\nInsu\ufb03cient human resource capacity\n54\nConstraints related to COVID-19\n52\nInsu\ufb03cient research and evidence\n46\nInsu\ufb03cient technologies, tools and methods\n43\nInsu\ufb03cient prioritization or competing \npriorities\n39\nInsu\ufb03cient multisectorall collaboration\n35\nIncomplete or lack of comprehensive plan or \nstrategy\n9\nLa",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0039.jpg"
+  },
+  {
+    "id": 151,
+    "doc_name": "WHO_Report",
+    "page_num": 40,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box\u00a01.3 Facing the consequences of climate change in the Caribbean (53) \nSaint Lucia, a small island developing state in the \nCaribbean, is highly vulnerable to the health risks posed \nby climate change. With much of the country\u2019s population \nand economic activity located along the coast, Saint \nLucia is particularly vulnerable to extreme weather \nevents and climate stresses. Climate-related health risks \nto the island\u2019s population include injuries and deaths \nfrom extreme weather events, vect",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0040.jpg"
+  },
+  {
+    "id": 152,
+    "doc_name": "WHO_Report",
+    "page_num": 41,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "References\n1.\t\nTrends in maternal mortality 2000 to 2020: estimates by WHO, UNICEF, UNFPA, World Bank Group and UNDESA/Population \nDivision. Geneva: World Health Organization; 2023 (https://apps.who.int/iris/handle/10665/366225, accessed 21\u00a0April 2023).\n2.\t\nGlobal health estimates 2019: deaths by cause, age, sex, by country and by region, 2000\u20132019. Geneva: World Health \nOrganization; 2020 (https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/, accessed 1 April 2023).\n3",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0041.jpg"
+  },
+  {
+    "id": 153,
+    "doc_name": "WHO_Report",
+    "page_num": 42,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "18.\t WHO announces certification programme for trans-fat elimination. Press release. Geneva: World Health Organization; \n2020 (https://www.who.int/news/item/17-11-2020-who-announces-certification-programme-for-trans-fat-elimination, accessed \n14 April 2023).\n19.\t  \t \u062d\u0644\u0645\u0644\n \u064a\u0641\n \u0632\u0628\u062e\u0644\u0627\n \u0627\u0642\u0628\u0637\n \u0629\u062d\u0626\u0627\u0644\u0644\n \u0629\u064a\u0646\u0641\u0644\u0627\n \u0629\u064a\u062f\u0648\u0639\u0633\u0644\u0627\n \u0644\u064a\u0644\u062f\n \u064a\u062f\u0627\u0634\u0631\u0627\n \u064a\u0639\u0646\u0635\u0645\u0644\n \u064a\u062f\u0631\u0648\u062a\u0633\u0645\u0648\n \u0632\u0628\u062e\u0644\u0627\n \u0635\u0648\u0635\u062e\u0628\n \u0645\u0627\u0632\u0644\u0625\u0644\u0627\n \u0644\u064a\u0644\u0642\u062a\u0628\nSFDA>FD 2018/2362 [Guidelines for salt reduction in bread]. Riyadh: Government of the Kingdom of Saudi Arabia; 2018 (https",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0042.jpg"
+  },
+  {
+    "id": 154,
+    "doc_name": "WHO_Report",
+    "page_num": 43,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "36.\t WHO UNFCCC Health and Climate Change Country Profiles 2015\u20132023. (online)[Website]:. Geneva: World Health Organization \n(https://www.who.int/teams/environment-climate-change-and-health/climate-change-and-health/evidence-monitoring/\ncountry-profiles, accessed 19 April 2023).\n37.\t Ebi K, \u00c5str\u00f6m C, Boyer C, Harrington L, Hess J, Honda Y et al. Using detection and attribution to quantify how climate change \nis affecting health. Health Aff. 2020;39(12):2168\u201374. doi:10.1377/hlthaff.2020.01004.\n38",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0043.jpg"
+  },
+  {
+    "id": 155,
+    "doc_name": "WHO_Report",
+    "page_num": 44,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0044.jpg"
+  },
+  {
+    "id": 156,
+    "doc_name": "WHO_Report",
+    "page_num": 45,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Summary status \nof the health-\nrelated SDGs \nand GPW 13 \nindicators\n02\u2009.",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0045.jpg"
+  },
+  {
+    "id": 157,
+    "doc_name": "WHO_Report",
+    "page_num": 46,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "A \nrange of thematic areas in health are addressed in the \nSDGs and GPW\u00a013. This chapter presents a summary \nstatus of indicators included in both frameworks, organized \naround the areas of infectious diseases, nutrition, injury and \nviolence, environmental risks, and UHC and health systems.\n\u20222.1 Infectious diseases\nInfectious diseases are primarily reflected in SDG target 3.3 which includes the indicators for HIV, TB, malaria, viral hepatitis and \nNTDs. This section summarizes the current statu",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0046.jpg"
+  },
+  {
+    "id": 158,
+    "doc_name": "WHO_Report",
+    "page_num": 47,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a02.1 New HIV infections (per 1000 uninfected population), by WHO region and global, 2000\u20132021\na.\t WHO regions (excluding Africa) and global\n0\n0.1\n0.2\n0.3\n0.4\n0.5\nNew HIV infections (per 1000 uninfected population)\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern Paci\ufb01c Region\nGlobal\n2000\n2001\n2002\n2003\n2004\n2005\n2006\n2007\n2008\n2009\n2010\n2011\n2012\n2013\n2014\n2015\n2016\n2017\n2019\n2020\n2018\n2021\nb.\t WHO African Region, eastern and southern Afric",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0047.jpg"
+  },
+  {
+    "id": 159,
+    "doc_name": "WHO_Report",
+    "page_num": 48,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box\u00a02.1. Use of subnational estimates to support targeted efforts in \nstrengthening HIV services in Africa\nIn 2021, adolescent girls and young women (aged \n15\u201324\u00a0years) were three times more likely to acquire HIV \nthan adolescent boys and young men of the same age \ngroup in sub-Saharan Africa (1). The UNAIDS-supported \nNaomi model provides local and district-level decision-\nmakers with the subnational HIV estimates they need \nto craft locally focused responses (4). In Mozambique, \nZambia and Z",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0048.jpg"
+  },
+  {
+    "id": 160,
+    "doc_name": "WHO_Report",
+    "page_num": 49,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Antimicrobial resistance\nAMR represents a serious global public health threat with \nsignificant global economic and security implications. One of the \nmain drivers of drug resistance is the excessive or inappropriate \nuse of antimicrobials in people, but also in animals and plants, \nespecially those used for food production. Antimicrobial \nresistant organisms are also found in the environment (in \nwater, soil and air).\nLaunched by WHO in 2015, the Global Antimicrobial Resistance \nand Use Surveil",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0049.jpg"
+  },
+  {
+    "id": 161,
+    "doc_name": "WHO_Report",
+    "page_num": 50,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Tuberculosis\nBefore the COVID-19 pandemic hit, TB was the top cause of \ndeath from a single infectious agent worldwide. It is also \nthe leading killer of people with HIV and a major cause of \ndeaths related to AMR (11). The COVID-19 pandemic has had \na negative impact on access to TB diagnosis and treatment \nin many countries, in turn resulting in global increases in the \nburden of TB disease. The 2025 milestones of WHO\u2019s End \nTB Strategy are a 50% reduction in the TB incidence rate \n(2015\u20132025)",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0050.jpg"
+  },
+  {
+    "id": 162,
+    "doc_name": "WHO_Report",
+    "page_num": 51,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a02.4 Trends in TB incidence rates by WHO region, 2000\u20132021\nIncidence rate per 100 000 population \nper year (log scale) \nIncidence\n2020 milestone\nNew and relapse case noti\ufb01cations\n10\n40\n20\n80\n160\n640\n320\n2000\n2005\n2010\n2015\n2021\nAfrican Region\nIncidence rate per 100 000 population \nper year (log scale) \nIncidence rate per 100 000 population \nper year (log scale) \nIncidence rate per 100 000 population \nper year (log scale) \nIncidence rate per 100 000 population \nper year (log scale) \nInciden",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0051.jpg"
+  },
+  {
+    "id": 163,
+    "doc_name": "WHO_Report",
+    "page_num": 52,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box 2.2 Leveraging timely surveillance to support TB service recovery \nduring the COVID-19 pandemic in Zambia (13) \nTB is one of the leading causes of morbidity and mortality \nin Zambia, especially for people living with HIV. Timely \ndetection, linkage to care and adherence to the TB \ntreatment regimen are critical to achieving successful \ntreatment outcomes, controlling the spread of disease \nand preventing the development of drug resistance in TB.\nDisruptions to the provision of, and access ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0052.jpg"
+  },
+  {
+    "id": 164,
+    "doc_name": "WHO_Report",
+    "page_num": 53,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Malaria\nThe Global technical strategy for malaria 2016\u20132030 (GTS) \ncalls for a reduction in malaria case incidence and mortality \nrates of at least 40% by 2020, 75% by 2025 and 90% by \n2030, from a 2015 baseline (16). Globally in 2021, there were \nan estimated 247\u00a0million (UI: 224\u2013 276\u00a0million) malaria cases \nin 84 malaria-endemic countries \u2013 an increase of 2\u00a0million \ncases compared with 2020. This is a lower increase compared \nto the jump from 232\u00a0million (UI: 213\u2013255\u00a0million) cases in \n2019 to",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0053.jpg"
+  },
+  {
+    "id": 165,
+    "doc_name": "WHO_Report",
+    "page_num": 54,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "b.\t Deaths\nOthers, 3.7%\nNigeria, 31.3%\nDemocratic Republic of the Congo, 12.6%\nUnited Republic of Tanzania, 4.1%\nNiger, 3.9%\nMozambique, 3.8%\nBurkina Faso, 3.4%\nMali, 3.3%\nUganda, 3.2%\nC\u00f4te d'Ivoire, 2.4%\nAngola, 2.4%\nCameroon, 2.3%\nGhana, 2.0%\nChad, 2.0%\nKenya, 1.9%\nBenin, 1.7%\nMadagascar, 1.6%\nGuinea, 1.6%\nEthiopia, 1.5%\nSierra Leone, 1.4%\nZambia, 1.4%\nSudan, 1.2%\nMalawi, 1.2%\nIndia, 1.2%\nSouth Sudan, 1.2%\nBurundi, 0.9%\nCentral African Republic, 0.8%\nSenegal, 0.7%\nLiberia, 0.6%\nTogo, 0.6%\nSour",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0054.jpg"
+  },
+  {
+    "id": 166,
+    "doc_name": "WHO_Report",
+    "page_num": 55,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a02.6 Hepatitis B incidence and mortality trends from new actions implemented under global health sector strategies \nversus no new actions, 2020\u20132030\n0\n200\n400\n600\n800\n1000\n1200\n1400\n1800\n1600\n2015\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\n2028\n2029\n2027\n2030\nNumber of new infections or deaths (thousands)\nNumber of new infections under the strategy\nNumber of new of infections without new actions\nNumber of deaths under the strategy\nNumber of deaths without new actions\nProgress in 2020\n1.5 mill",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0055.jpg"
+  },
+  {
+    "id": 167,
+    "doc_name": "WHO_Report",
+    "page_num": 56,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Poliomyelitis caused by WPV\nPoliomyelitis is a highly infectious viral disease that primarily \naffects children under 5\u00a0years of age. WPV cases have decreased \nby over 99% since the launch of the Global Polio Eradication \nInitiative in 1988 \u2013 from an estimated 350\u00a0000 cases in more \nthan 125 endemic countries to six reported cases in 2021 (24).\nOf the three strains of WPV (types 1, 2 and 3), type 2 was \ndeclared eradicated in 2015 and type 3 was declared eradicated \nin 2019. Only type 1 WPV rema",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0056.jpg"
+  },
+  {
+    "id": 168,
+    "doc_name": "WHO_Report",
+    "page_num": 57,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20222.2 Child malnutrition and \nanaemia among women\nMalnutrition refers to deficiencies or excesses in nutrient intake, the imbalance of essential nutrients or impaired nutrient utilization. \nAll countries are affected by one or more forms of malnutrition. This section discusses the SDG indicators on malnutrition among \nchildren under 5 years of age and anaemia among women aged 15\u201319 years.\nChild malnutrition\nAdequate nutrition is fundamental to child development, \nespecially in early life. When fe",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0057.jpg"
+  },
+  {
+    "id": 169,
+    "doc_name": "WHO_Report",
+    "page_num": 58,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Stunting\nStunting is the result of chronic and recurrent malnutrition \nin mothers and in children who do not grow to their \nmaximum potential.\nThe global prevalence of stunting in children under 5\u00a0years \nof age fell from 33.0% (UI:\u00a032.4\u201333.5) in 2000 to 22.3% \n(UI:\u00a021.8\u201322.9) in 2022. The decline occurred more rapidly \nduring the MDG era, with an ARR of 2.0% between 2000 and \n2015 \u2013 spurred by the rapid decline during the second half of \nthe period \u2013 compared to the decline since the start of th",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0058.jpg"
+  },
+  {
+    "id": 170,
+    "doc_name": "WHO_Report",
+    "page_num": 59,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Oveweight\n0\n4\n2\n8\n6\n12\n10\nPrevalence (%)\n2000\n2001\n2002\n2003\n2004\n2005\n2006\n2007\n2008\n2009\n2010\n2011\n2012\n2013\n2014\n2015\n2016\n2017\n2019\n2020\n2018\n2022\n2021\nAfrican Region\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern Paci\ufb01c Region\nGlobal\nSource: Ref. (27).\nOverweight\nChildhood overweight and obesity increase the risk of obesity, \nNCDs, premature death and disability in adulthood. Globally \nin 2000, 33.0\u00a0million children under 5\u00a0years of age [5",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0059.jpg"
+  },
+  {
+    "id": 171,
+    "doc_name": "WHO_Report",
+    "page_num": 60,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Anaemia in women aged 15\u201349 years\nAnaemia is an indicator of both poor nutrition and poor health, \nhaving significant adverse health consequences for women \nand their children. Severe anaemia during pregnancy increases \nthe risk of maternal and perinatal mortality, low birth weight, \nand poor growth and development in babies. Anaemia can also \naffect social and economic development as it causes fatigue \nand lowered productivity.\nAlthough the global prevalence of anaemia in women aged \n15\u201349\u00a0year",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0060.jpg"
+  },
+  {
+    "id": 172,
+    "doc_name": "WHO_Report",
+    "page_num": 61,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Burden of multiple forms of malnutrition\nIn many countries, several factors influence the nutritional \nstatus in children under 5\u00a0years of age; extremes of malnutrition \nmay coexist with high prevalence of stunting, overweight \nand obesity at the same time. In addition, high prevalence of \nanaemia may also be present.\nNutrition interventions should be comprehensive in order to \nreach the multiple burdens of malnutrition. Figure\u00a02.10 is based \non an analysis of countries with published estimates ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0061.jpg"
+  },
+  {
+    "id": 173,
+    "doc_name": "WHO_Report",
+    "page_num": 62,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20222.3 Injuries and violence\nGlobal death rates due to injuries declined by 20% during \nthe period 2000\u20132019 \u2013 from 71.7 (UI:\u00a053.8\u201393.8) deaths per \n100\u00a0000 population to 57.4 (UI:\u00a038.7\u201381.4) deaths per 100\u00a0000 \npopulation. Over this period, injuries caused about 8% of all \ndeaths. In 2019, deaths due to road traffic injuries made up \n29% of all injury deaths, followed by suicide and falls (each \ncausing 16% of all injury deaths), and homicide (11% of all \ninjury deaths) (29).\nThe suicide rate fel",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0062.jpg"
+  },
+  {
+    "id": 174,
+    "doc_name": "WHO_Report",
+    "page_num": 63,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a02.11 Mortality rates due to suicide, homicide and road traffic injury, by WHO region and globally, 2000\u20132019\nAfrican Region\nRegion of the Americas*\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern Paci\ufb01c Region\nGlobal\nAfrican Region\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern Paci\ufb01c Region\nGlobal\nAfrican Region\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\nSouth-East Asia Region\nWestern",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0063.jpg"
+  },
+  {
+    "id": 175,
+    "doc_name": "WHO_Report",
+    "page_num": 64,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box 2.3. Ratifying Mexico\u2019s National Law of Mobility and Road Safety (13) \nThe number of road traffic fatalities in Mexico, a country \nof nearly 130\u00a0million people, has remained consistently \nhigh in recent years, despite extensive efforts at national \nand subnational levels. More than 16\u00a0000 deaths were \nrecorded in 2019 alone (30). Road traffic injuries were \nestimated to be the tenth leading cause of death (31). \nThere was a lack of accountability in different sectors \nand institutions of t",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0064.jpg"
+  },
+  {
+    "id": 176,
+    "doc_name": "WHO_Report",
+    "page_num": 65,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20222.4 Environmental risks\n2\t Constant (2021) US$.\nHealthy environments \u2013 including adequate water, sanitation \nand hygiene (WASH), clean air, safe use of chemicals, healthy and \nsafe workplaces, sound agricultural practices, health-supportive \ncities and built environments, protection from radiation, a stable \nclimate and preserved nature \u2013 are all prerequisites for good \nhealth. An estimated 24% of deaths globally were due to \nmodifiable environmental factors in 2016 and are therefore \npreventab",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0065.jpg"
+  },
+  {
+    "id": 177,
+    "doc_name": "WHO_Report",
+    "page_num": 66,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a02.13 Proportion of population using WASH services, globally and by WHO region, 2020\n0\n20\n40\n60\n80\n100\nProportion of the population (%)\nSafely-managed drinking-water services\nSafely-managed sanitation services\nHand-washing facility with soap and water\n81\n52\n92\n70\n65\n32\n23\n28\n56\n81\n46\n71\n74\n54\n71\nAfrican Region\nRegion of the \nAmericas\nEastern \nMediterranean \nRegion\nEuropean \nRegion\nSouth-East Asia \nRegion\nWestern Paci\ufb01c \nRegion\nGlobal\nNote: Absence of bar means no aggregate statistics are a",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0066.jpg"
+  },
+  {
+    "id": 178,
+    "doc_name": "WHO_Report",
+    "page_num": 67,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box 2.4 New data for assessing WASH services in Montenegrin health care \nfacilities (13) \nIn 2019, the World Health Assembly adopted resolution \nWHA72.7 on WASH in health care facilities (38), calling \nfor adequate WASH services for providing safe, people-\ncentred health care and achieving UHC. Integration of \nWASH in health care services can catalyse improvements \nin quality of care, staff morale and performance, health \ncare costs, disaster/outbreak resilience, infection \nprevention and cont",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0067.jpg"
+  },
+  {
+    "id": 179,
+    "doc_name": "WHO_Report",
+    "page_num": 68,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Air pollution\n3\t Particulate matter with diameters equal to or smaller than 2.5 \u03bcm (PM2.5).\nBoth indoor and outdoor air pollution cause respiratory, \ncardiovascular and other diseases, leading to significant burdens \nof morbidity and mortality worldwide.\nInefficient and polluting fuels and technologies in and around \nthe home are the main source of household air pollution. In 2021, \nit is estimated that 5.6\u00a0billion people \u2013 or 71% (UI: 67\u201375%) of \nthe global population \u2013 were primarily using cle",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0068.jpg"
+  },
+  {
+    "id": 180,
+    "doc_name": "WHO_Report",
+    "page_num": 69,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a02.15 Annual mean concentrations of fine particulate matter (PM2.5) at national level, and in rural areas as compared to \ntowns and cities, by country/territory, 2019\n\u0001\u06fc\u0451\n6\u201310\n\u044d\u044d\u0498\u044d\u0451\n\u044d\u0452\u0498\u044e\u0451\n\u044e\u0452\u0498\u044f\u0451\n\u06fb\u044f\u0451\nAnnual mean concentration of\nfine particulate matter (PM\u044e\u0482\u0451)\nHigher than cities\nHigher than towns\nAnnual mean concentration\nof fine particulate matter\n(PM\u044e\u0482\u0451) in rural areas\nNot applicable\nNo data available\n0\n2000\n4000\n1000\nkm\n\u0001\u06fc\u0451\n6\u201310\n\u044d\u044d\u0498\u044d\u0451\n\u044d\u0452\u0498\u044e\u0451\n\u044e\u0452\u0498\u044f\u0451\n\u06fb\u044f\u0451\nAnnual mean concentration of\nfine part",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0069.jpg"
+  },
+  {
+    "id": 181,
+    "doc_name": "WHO_Report",
+    "page_num": 70,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Unintentional poisoning\nUnintentional poisoning can be caused by household chemicals, \npesticides, kerosene, carbon monoxide and medicines or may \nbe the result of environmental contamination or occupational \nchemical exposure. Unintentional poisonings were responsible \nfor about 84\u00a0000 (UI:\u00a048 000\u2013137 000) deaths in 2019 \u2013 of \nwhich 73% are thought to be preventable through sound \nchemical management (29,47). Because of occupational \nexposures, death rates due to unintentional poisonings are \nh",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0070.jpg"
+  },
+  {
+    "id": 182,
+    "doc_name": "WHO_Report",
+    "page_num": 71,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20222.5 UHC and health systems\nUHC means that all people can get the health services they \nneed, of good quality, and without facing financial hardship from \nthe need to pay for those services. SDG target 3.8 specifically \naims to achieve UHC \u2013 including financial risk protection, \naccess to quality essential health care services and access to \nsafe, effective, quality and affordable essential medicines and \nvaccines for all \u2013 by 2030. Advances towards this target are \ntracked through indicators on",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0071.jpg"
+  },
+  {
+    "id": 183,
+    "doc_name": "WHO_Report",
+    "page_num": 72,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "personnel available to meet the needs of pregnant women \nand newborns, particularly in underserved areas.\nImmunization uptake is a critical component of primary health \ncare and a key measurement of progress on the path to UHC. \nOver the past 30\u00a0years, increasing and sustained levels of \nimmunizations among children have contributed to improved \nrates of childhood survival and well-being. Unfortunately, \nthe proportion of one-year-old children vaccinated with three \ndoses of diphtheria, tetanus ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0072.jpg"
+  },
+  {
+    "id": 184,
+    "doc_name": "WHO_Report",
+    "page_num": 73,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box 2.5 Analysis of an RMNCH service coverage index at subnational level \nin Rwanda\nAdvances in small area estimation (SAE) methods can be \nused with household survey data to produce estimates for \nsmaller subgroups by using spatial correlation between \ndata points, whereas previously it was not possible \nto calculate reliable direct estimates for second-level \nadministrative units due to the absence or lack of data.\nIn this analysis, data from the Rwanda Demographic and \nHealth Survey (DHS) 2",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0073.jpg"
+  },
+  {
+    "id": 185,
+    "doc_name": "WHO_Report",
+    "page_num": 74,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box 2.5 Analysis of an RMNCH service coverage index at subnational level \nin Rwanda\nFigure\u00a02.19 RMNCH service coverage at subnational level in Rwanda\na.\t Service coverage index for RMNCH, Rwanda, \n2019\u20132020\nBURUNDI\nUNITED\nREPUBLIC OF\nTANZANIA\nUGANDA\nDEMOCRATIC\nREPUBLIC OF\nTHE CONGO\nE S T\nM V K\nN O R\nO U E\nS U D\nBugesera\nGatsibo\nKayonza\nKirehe\nNgoma\nNyagatare\nRwamagana\nGasabo\nKicukiro\nNyarugenge\nBurera\nGakenke\nGicumbi\nMusanze\nRulindo\nKarongi\nNgororero\nNyabihu\nNyamasheke\nRubavu\nRusizi\nRutsiro\nGi",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0074.jpg"
+  },
+  {
+    "id": 186,
+    "doc_name": "WHO_Report",
+    "page_num": 75,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "coverage was found in the WHO African and Western Pacific \nregions, whereas the Eastern Mediterranean Region had the \nlowest coverage in 2021. The roll-out of effective HIV treatment \nhas reduced global HIV-related deaths by 52% since 2010 \u2013 \nfrom 1.4 (UI: 1.1\u20131.8) million to 650\u00a0000 (UI:\u00a0510\u00a0000\u2013860 \n000) in 2021 (2,3).\nFigure\u00a02.20 HIV testing and treatment cascade\na.\t Global, 2015 and 2021\n \n0\n20\n40\n60\n80\n100\nPercentage (%)\nPeople living with HIV who know their status\nPeople living with HIV wh",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0075.jpg"
+  },
+  {
+    "id": 187,
+    "doc_name": "WHO_Report",
+    "page_num": 76,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "NCDs and mental health\nGlobally, NCDs are responsible for the highest proportion of \nthe disease burden (see section 1.3 on major noncommunicable \ndiseases and related risk factors). NCDs result from a \ncombination of genetic, physiological, environmental and \nbehavioural factors; consequently, prevention and control \nefforts tend to focus on reducing relevant risk factors for \nthese diseases. In terms of service coverage on the pathway to \nUHC, preventive, diagnostic and treatment services for ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0076.jpg"
+  },
+  {
+    "id": 188,
+    "doc_name": "WHO_Report",
+    "page_num": 77,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a02.21 Density of select health professionals per 10\u00a0000 population, 2014\u20132021\nPer 10 000 population\n0\n50\n60\n70\n90\n80\nMedical doctors\nAfrican \nRegion\nRegion of the \nAmericas\nEastern \nMediterranean \nRegion\nEuropean \nRegion\nSouth-East \nAsia Region\nWestern \nPaci\ufb01c Region\nNursing and midwifery personnel\nAfrican \nRegion\nRegion of the \nAmericas\nEastern \nMediterranean \nRegion\nEuropean \nRegion\nSouth-East \nAsia Region\nWestern \nPaci\ufb01c Region\nPer 10 000 population\n0\n2\n1\n3\n4\n5\n7\n6\nDentists\nAfrican \nReg",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0077.jpg"
+  },
+  {
+    "id": 189,
+    "doc_name": "WHO_Report",
+    "page_num": 78,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022\u2009Box 2.6 An evidence-based approach to ensuring retention and effective \ndeployment of health workers in support of UHC Nepal (13) \nHaving the right number of health workers in the right \nplaces and at the right times is crucial to meeting \npopulation health needs and achieving UHC. In Nepal, \nchallenges in human resources for health include the \nover- and under-production of different cadres of \nhealth workers, unequal distribution of workloads and \ngeographical disparities in health worker de",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0078.jpg"
+  },
+  {
+    "id": 190,
+    "doc_name": "WHO_Report",
+    "page_num": 79,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "References\n1.\t\nIn danger: UNAIDS global AIDS update 2022. Geneva: Joint United Nations Programme on HIV/AIDS; 2022 (https://www.\nunaids.org/en/resources/documents/2022/in-danger-global-aids-update, accessed 8 April 2023).\n2.\t\nAIDSinfo (online database) Geneva: Joint United Nations Programme on HIV/AIDS (UNAIDS (https://aidsinfo.unaids.org/, \naccessed 27 February 2023).\n3.\t\nHIV/AIDS (Global Health Observatory online database). Geneva: World Health Organization; 2023 (https://www.who.int/\ndata/gho",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0079.jpg"
+  },
+  {
+    "id": 191,
+    "doc_name": "WHO_Report",
+    "page_num": 80,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "20.\t Global progress report on HIV, viral hepatitis and sexually transmitted infections, 2021. Accountability for the global health \nsector strategies 2016\u20132021: actions for impact. Geneva: World Health Organization; June 2021 (https://apps.who.int/iris/\nhandle/10665/341412, accessed 7 March 2023.\n21.\t Hepatitis B surface antigen (HBsAg) prevalence among children under 5 years. Global Health Observatory data. Geneva: \nWorld Health Organization (https://www.who.int/data/gho/data/indicators/indica",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0080.jpg"
+  },
+  {
+    "id": 192,
+    "doc_name": "WHO_Report",
+    "page_num": 81,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "40.\t National situation assessment of water, sanitation and hygiene (WASH) in health care facilities in Montenegro. Podgorica: \nMinistry of Health of Montenegro and Institute of Public Health of Montenegro (in preparation).\n41.\t Progress on wastewater treatment \u2013 Global status and acceleration needs for SDG indicator 6.3.1. New York (NY) and Geneva: \nUnited Nations Human Settlements Programme and World Health Organization; 2021 (https://www.unwater.org/publications/\nprogress-wastewater-treatment",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0081.jpg"
+  },
+  {
+    "id": 193,
+    "doc_name": "WHO_Report",
+    "page_num": 82,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "61.\t Assessing national capacity for the prevention and control of noncommunicable diseases: report of the 2019 global survey. \nGeneva: World Health Organization; 2020 (https://apps.who.int/iris/handle/10665/331452, accessed 7 April 2023).\n62.\t Global health estimates 2019: disease burden by cause, age, sex, by country and by region, 2000\u20132019. Geneva, World \nHealth Organization; 2020 (https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates, accessed \n22 April 2023).\n63.\t ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0082.jpg"
+  },
+  {
+    "id": 194,
+    "doc_name": "WHO_Report",
+    "page_num": 83,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Building on past \nachievements \nto prepare for \nthe next stage of \nglobal health\n03.",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0083.jpg"
+  },
+  {
+    "id": 195,
+    "doc_name": "WHO_Report",
+    "page_num": 84,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20223.1 Improvements in overall \npopulation health over the \nlast seven decades\n1\t Unless otherwise noted, data on life expectancy, causes of death and burden of disease in this section are derived from the Global Health Estimates 2000\u20132019 (GHE2019) and World \npopulation prospects: 2022 revision (WPP2022). Given the overall good comparability of the two datasets at global and regional levels, the estimates from GHE2019 are used where \npossible and those from WPP2022 are used in supplement to enabl",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0084.jpg"
+  },
+  {
+    "id": 196,
+    "doc_name": "WHO_Report",
+    "page_num": 85,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a03.1 Life expectancy at birth, WHO regions and global, 1950\u20132048\nLife expectancy at birth (years)\n20\n60\n50\n40\n30\n70\n90\n80\n1950\n2000\n2019\n2020\n2048\nAfrican Region\n1950\n2000\n2019\n2020\n2048\nRegion of the Americas\n1950\n2000\n2019\n2020\n2048\nEastern Mediterranean Region\n1950\n2000\n2019\n2020\n2048\nEuropean Region\n20\n60\n50\n40\n30\n70\n90\n80\n1950\n2000\n2019\n2020\n2048\nSouth-East Asia Region\n1950\n2000\n2019\n2020\n2048\nWestern Paci\ufb01c\n1950\n2000\n2019\n2020\n2048\nGlobal\n37.6\n52.7\n64.5\n60.9\n67.0\n56.0\n74.1\n77.2\n74.9\n",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0085.jpg"
+  },
+  {
+    "id": 197,
+    "doc_name": "WHO_Report",
+    "page_num": 86,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20223.2 Rapid epidemiological \ntransitions shifting disease \nburdens in recent decades\nProgress in survival reflects well the rapid epidemiological \ntransition that has taken place in the last century across the \nworld. The transition is characterized by the shifting burden of \ndiseases, from high child mortality and deaths due to infectious \ndiseases to high prevalence of chronic NCDs. As shown by \nWHO\u2019s Global health estimates 2019, a marked shift has \noccurred in the two decades since 2000 alone",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0086.jpg"
+  },
+  {
+    "id": 198,
+    "doc_name": "WHO_Report",
+    "page_num": 87,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20223.3 Driving factors for the \ntransition and WHO\u2019s \ncontribution\nThe epidemiological transition is multifaceted and was driven by \nmany interrelated factors. The shifting in burden of diseases is \npartly due to demographic changes. Improved survival together \nwith declining fertility rates resulted in a population with a \nhigher proportion of older adults who have an elevated risk \nof developing NCDs.\nChanges in health determinants, including risk factors, \nalso played a major role. Thanks to im",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0087.jpg"
+  },
+  {
+    "id": 199,
+    "doc_name": "WHO_Report",
+    "page_num": 88,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a03.3 Seventy-five years of improving public health, 1948\u20132023\n1948\nWHO Constituion comes \ninto force\n1974\nWHO founds the \nExpanded Programme \non Immunization to \nbring life-saving vaccines \nto all the world's children\n1978\nWHO launches the global diarrhoeal \ndiseases programme with oral \nrehydration salts at its heart\n\u2022\nThe International Conference on Primary \nHealth Care, in Alma-Ata, Kazakhstan, \nsets the aspirational goal, \"Health for All\", \nlaying the groundwork for WHO's  call for \nUH",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0088.jpg"
+  },
+  {
+    "id": 200,
+    "doc_name": "WHO_Report",
+    "page_num": 89,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "As the world moves towards achieving the SDG targets by \n2030, WHO has redoubled its commitment to the \u201cHealth \nfor All\u201d goal adopted in Alma-Ata in 1978 and the Political \nDeclaration of the High-level Meeting on UHC. The Organization \nis working closely with countries to orient their health systems \ntowards people-centred, resilient and sustainable primary \nhealth care. Acceleration towards UHC is an integral pillar \nof the Triple Billion strategic priorities outlined in GPW 13: \n1\u00a0billion mor",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0089.jpg"
+  },
+  {
+    "id": 201,
+    "doc_name": "WHO_Report",
+    "page_num": 90,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u20223.4 Implications for the next \nstage of global health\nIf past trends continue to WHO\u2019s 100th anniversary, by 2048 \nabout 86% of global deaths will be attributed to NCDs, \nand the communicable group and injuries will each account \nfor about 6% of all deaths. In particular, the Region of the \nAmericas and the Western Pacific and European regions are \neach expected to see NCDs accounting for over 90% of all \ndeaths by 2048, while causes from the communicable group \nwill be responsible for below 3%",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0090.jpg"
+  },
+  {
+    "id": 202,
+    "doc_name": "WHO_Report",
+    "page_num": 91,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Figure\u00a03.4 Composition of causes of death, WHO regions and global, 2000\u20132048\nPercentage (%)\n0\n60\n40\n20\n80\n100\nAfrican Region\nRegion of the Americas\nEastern Mediterranean Region\nEuropean Region\n0\n80\n60\n40\n20\n100\n2000\n2010\n2020\n2030\n2040\n2048\n2000\n2010\n2020\n2030\n2040\n2048\n2000\n2010\n2020\n2030\n2040\n2048\n2000\n2010\n2020\n2030\n2040\n2048\n2000\n2010\n2020\n2030\n2040\n2048\n2000\n2010\n2020\n2030\n2040\n2048\n2000\n2010\n2020\n2030\n2040\n2048\nSouth-East Asia Region\nWestern Paci\ufb01c\nGlobal\nCommunicable, maternal, perinatal ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0091.jpg"
+  },
+  {
+    "id": 203,
+    "doc_name": "WHO_Report",
+    "page_num": 92,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Despite the progress and achievements in public health, \ninequalities persist. The most vulnerable populations continue to \nface an elevated risk of dying and disablement from avoidable \ncommunicable, maternal, perinatal and malnutrition conditions, \nas well as injuries that are well prevented and controlled in \nhigher-resourced settings. Along with these existing challenges, \nthe emerging NCD pandemic associated with unhealthy \nlifestyles, environmental hazards and an ageing population \ncreates",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0092.jpg"
+  },
+  {
+    "id": 204,
+    "doc_name": "WHO_Report",
+    "page_num": 93,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "References\n1.\t\nGlobal health estimates 2019: Life expectancy, 2000\u20132019. Geneva: World Health Organization; 2020 (https://www.who.\nint/data/gho/data/themes/mortality-and-global-health-estimates/, accessed 2 May 2022). WHO Member States with a \npopulation of less than 90\u00a0000 in 2019 were not included in the analysis.\n2.\t\nWorld population prospects: 2022 revision. New York (NY): United Nations, Department of Economic and Social Affairs, \nPopulation Division; 2022 (https://population.un.org/wpp/, a",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0093.jpg"
+  },
+  {
+    "id": 205,
+    "doc_name": "WHO_Report",
+    "page_num": 94,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0094.jpg"
+  },
+  {
+    "id": 206,
+    "doc_name": "WHO_Report",
+    "page_num": 95,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022Annex 1. Country, area, \nWHO region and global \nhealth statistics\nExplanatory notes\n1\t For more information, see: World health statistics 2018: monitoring health for the SDGs. Geneva: World Health Organization; 2018 (https://apps.who.int/iris/bitstream/hand\nle/10665/272596/9789241565585-eng.pdf, accessed 6 May 2022).\n2\t The Global Health Observatory (GHO) is a WHO online portal that provides access to data and analyses for monitoring the global health situation (https://www.who.int/data/gho, ac",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0095.jpg"
+  },
+  {
+    "id": 207,
+    "doc_name": "WHO_Report",
+    "page_num": 96,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\nTable 1. Annex 1-1\nTotal populationa (000s)\nLife expectancy at birthb (years)\nHealthy life expectancy at birthb (years)\nData type\nComparable estimates\nComparable estimates\nComparable estimates\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nCountries and areas\n2021\n2019\n2019\nAfghanistan\n20 255\n19 845\n40 099\n63.3\n63.2\n63.2\n54.7\n53.2\n53.9\nAlbania\n1 426\n1 429\n2 855\n76.3\n79.9\n78.0\n68.0\n70.3\n69.1\nAlgeria\n22 497\n21 681\n44 178\n76.2\n78.1\n77.1\n66.7\n66.1\n66.4\nAndorra\n-\n-\n79\n-\n-",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0096.jpg"
+  },
+  {
+    "id": 208,
+    "doc_name": "WHO_Report",
+    "page_num": 97,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\n3.1\n3.2\n3.3\nMaternal mortality \nratioc (per \n100\u00a0000 live \nbirths)\nProportion \nof births \nattended by \nskilled health \npersonneld (%)\nUnder-five \nmortality ratee \n(per 1000 live \nbirths)\nNeonatal \nmortality ratee \n(per 1000 live \nbirths)\nNew HIV \ninfectionsf \n(per 1000 \nuninfected \npopulation)\nTuberculosis \nincidenceg \n(per 100 000 \npopulation)\nMalaria \nincidenceh \n(per 1000 \npopulation at \nrisk)\nHepatitis B \nsurface antigen \n(HBsAg) \nprevalence \namong children \nunder 5 yearsi \n(%)\nReport",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0097.jpg"
+  },
+  {
+    "id": 209,
+    "doc_name": "WHO_Report",
+    "page_num": 98,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\nTotal populationa (000s)\nLife expectancy at birthb (years)\nHealthy life expectancy at birthb (years)\nData type\nComparable estimates\nComparable estimates\nComparable estimates\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nCountries and areas\n2021\n2019\n2019\nDominica\n-\n-\n 72\n-\n-\n-\n-\n-\n-\nDominican Republic\n5 582\n5 536\n11 118\n69.8\n76.2\n72.8\n62.1\n66.1\n64.0\nEcuador\n8 887\n8 911\n17 798\n76.4\n80.5\n78.4\n67.7\n69.3\n68.5\nEgypt\n55 260\n54 002\n109 262\n69.6\n74.1\n71.8\n62.3\n63.7\n63.0\nEl ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0098.jpg"
+  },
+  {
+    "id": 210,
+    "doc_name": "WHO_Report",
+    "page_num": 99,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\n3.1\n3.2\n3.3\nMaternal mortality \nratioc (per \n100\u00a0000 live \nbirths)\nProportion \nof births \nattended by \nskilled health \npersonneld (%)\nUnder-five \nmortality ratee \n(per 1000 live \nbirths)\nNeonatal \nmortality ratee \n(per 1000 live \nbirths)\nNew HIV \ninfectionsf \n(per 1000 \nuninfected \npopulation)\nTuberculosis \nincidenceg \n(per 100 000 \npopulation)\nMalaria \nincidenceh \n(per 1000 \npopulation at \nrisk)\nHepatitis B \nsurface antigen \n(HBsAg) \nprevalence \namong children \nunder 5 yearsi \n(%)\nReport",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0099.jpg"
+  },
+  {
+    "id": 211,
+    "doc_name": "WHO_Report",
+    "page_num": 100,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\nTotal populationa (000s)\nLife expectancy at birthb (years)\nHealthy life expectancy at birthb (years)\nData type\nComparable estimates\nComparable estimates\nComparable estimates\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nCountries and areas\n2021\n2019\n2019\nMali\n11 061\n10 844\n21 905\n62.2\n63.4\n62.8\n54.8\n54.5\n54.6\nMalta\n 274\n 253\n 527\n79.9\n83.8\n81.9\n70.9\n71.9\n71.5\nMarshall Islands\n-\n-\n 42\n-\n-\n-\n-\n-\n-\nMauritania\n2 261\n2 354\n4 615\n68.1\n68.7\n68.4\n60.2\n59.4\n59.8\nMauritius\n 6",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0100.jpg"
+  },
+  {
+    "id": 212,
+    "doc_name": "WHO_Report",
+    "page_num": 101,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\n3.1\n3.2\n3.3\nMaternal mortality \nratioc (per \n100\u00a0000 live \nbirths)\nProportion \nof births \nattended by \nskilled health \npersonneld (%)\nUnder-five \nmortality ratee \n(per 1000 live \nbirths)\nNeonatal \nmortality ratee \n(per 1000 live \nbirths)\nNew HIV \ninfectionsf \n(per 1000 \nuninfected \npopulation)\nTuberculosis \nincidenceg \n(per 100 000 \npopulation)\nMalaria \nincidenceh \n(per 1000 \npopulation at \nrisk)\nHepatitis B \nsurface antigen \n(HBsAg) \nprevalence \namong children \nunder 5 yearsi \n(%)\nReport",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0101.jpg"
+  },
+  {
+    "id": 213,
+    "doc_name": "WHO_Report",
+    "page_num": 102,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\nTotal populationa (000s)\nLife expectancy at birthb (years)\nHealthy life expectancy at birthb (years)\nData type\nComparable estimates\nComparable estimates\nComparable estimates\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nMale\nFemale\nBoth sexes\nCountries and areas\n2021\n2019\n2019\nSingapore\n3 107\n2 834\n5 941\n81.0\n85.5\n83.2\n72.4\n74.7\n73.6\nSlovakia\n2 660\n2 788\n5 448\n74.8\n81.4\n78.2\n66.2\n70.8\n68.5\nSlovenia\n1 065\n1 054\n2 119\n78.6\n84.1\n81.3\n69.0\n72.5\n70.7\nSolomon Islands\n 362\n 346\n 708\n62.9\n67.9\n65",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0102.jpg"
+  },
+  {
+    "id": 214,
+    "doc_name": "WHO_Report",
+    "page_num": 103,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 1\n3.1\n3.2\n3.3\nMaternal mortality \nratioc (per \n100\u00a0000 live \nbirths)\nProportion \nof births \nattended by \nskilled health \npersonneld (%)\nUnder-five \nmortality ratee \n(per 1000 live \nbirths)\nNeonatal \nmortality ratee \n(per 1000 live \nbirths)\nNew HIV \ninfectionsf \n(per 1000 \nuninfected \npopulation)\nTuberculosis \nincidenceg \n(per 100 000 \npopulation)\nMalaria \nincidenceh \n(per 1000 \npopulation at \nrisk)\nHepatitis B \nsurface antigen \n(HBsAg) \nprevalence \namong children \nunder 5 yearsi \n(%)\nReport",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0103.jpg"
+  },
+  {
+    "id": 215,
+    "doc_name": "WHO_Report",
+    "page_num": 104,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 2\nTable 2. Annex 1-2\n3.4\n3.5\n3.6\n3.7\nProbability of \ndying from \nany of CVD, \ncancer, diabetes, \nCRD between age \n30 and exact age \n70k (%)\nSuicide mortality \nratek (per 100 000 \npopulation)\nTotal alcohol \nper capita \n(\u2265\u00a015\u00a0years of age) \nconsumptionl \n(litres of pure \nalcohol)\nRoad traffic \nmortality ratek,ay \n(per 100 000 \npopulation)\nProportion \nof women of \nreproductive age \nwho have their \nneed for family \nplanning satisfied \nwith modern \nmethodsm (%)\nAdolescent birth \nraten (per 1000 ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0104.jpg"
+  },
+  {
+    "id": 216,
+    "doc_name": "WHO_Report",
+    "page_num": 105,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.7\n3.8\n3.9\nAdolescent birth \nraten (per 1000 \nwomen aged \n10\u201314\u00a0years)\nUHC: Service \ncoverage indexo\nPopulation \nwith household \nexpenditures on \nhealth > 10% of \ntotal household \nexpenditure or \nincomep (%)\nPopulation \nwith household \nexpenditures on \nhealth > 25% of \ntotal household \nexpenditure or \nincomep (%)\nAge-standardized \nmortality rate \nattributed to \nhousehold and \nambient air \npollutionq (per 100 \n000 population) \nMortality rate \nattributed to \nexposure to unsafe \nWASH servicesr (pe",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0105.jpg"
+  },
+  {
+    "id": 217,
+    "doc_name": "WHO_Report",
+    "page_num": 106,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 2\n3.4\n3.5\n3.6\n3.7\nProbability of \ndying from \nany of CVD, \ncancer, diabetes, \nCRD between age \n30 and exact age \n70k (%)\nSuicide mortality \nratek (per 100 000 \npopulation)\nTotal alcohol \nper capita \n(\u2265\u00a015\u00a0years of age) \nconsumptionl \n(litres of pure \nalcohol)\nRoad traffic \nmortality ratek,ay \n(per 100 000 \npopulation)\nProportion \nof women of \nreproductive age \nwho have their \nneed for family \nplanning satisfied \nwith modern \nmethodsm (%)\nAdolescent birth \nraten (per 1000 \nwomen aged \n15\u201319\u00a0",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0106.jpg"
+  },
+  {
+    "id": 218,
+    "doc_name": "WHO_Report",
+    "page_num": 107,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.7\n3.8\n3.9\nAdolescent birth \nraten (per 1000 \nwomen aged \n10\u201314\u00a0years)\nUHC: Service \ncoverage indexo\nPopulation \nwith household \nexpenditures on \nhealth > 10% of \ntotal household \nexpenditure or \nincomep (%)\nPopulation \nwith household \nexpenditures on \nhealth > 25% of \ntotal household \nexpenditure or \nincomep (%)\nAge-standardized \nmortality rate \nattributed to \nhousehold and \nambient air \npollutionq (per 100 \n000 population) \nMortality rate \nattributed to \nexposure to unsafe \nWASH servicesr (pe",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0107.jpg"
+  },
+  {
+    "id": 219,
+    "doc_name": "WHO_Report",
+    "page_num": 108,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 2\n3.4\n3.5\n3.6\n3.7\nProbability of \ndying from \nany of CVD, \ncancer, diabetes, \nCRD between age \n30 and exact age \n70k (%)\nSuicide mortality \nratek (per 100 000 \npopulation)\nTotal alcohol \nper capita \n(\u2265\u00a015\u00a0years of age) \nconsumptionl \n(litres of pure \nalcohol)\nRoad traffic \nmortality ratek,ay \n(per 100 000 \npopulation)\nProportion \nof women of \nreproductive age \nwho have their \nneed for family \nplanning satisfied \nwith modern \nmethodsm (%)\nAdolescent birth \nraten (per 1000 \nwomen aged \n15\u201319\u00a0",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0108.jpg"
+  },
+  {
+    "id": 220,
+    "doc_name": "WHO_Report",
+    "page_num": 109,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.7\n3.8\n3.9\nAdolescent birth \nraten (per 1000 \nwomen aged \n10\u201314\u00a0years)\nUHC: Service \ncoverage indexo\nPopulation \nwith household \nexpenditures on \nhealth > 10% of \ntotal household \nexpenditure or \nincomep (%)\nPopulation \nwith household \nexpenditures on \nhealth > 25% of \ntotal household \nexpenditure or \nincomep (%)\nAge-standardized \nmortality rate \nattributed to \nhousehold and \nambient air \npollutionq (per 100 \n000 population) \nMortality rate \nattributed to \nexposure to unsafe \nWASH servicesr (pe",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0109.jpg"
+  },
+  {
+    "id": 221,
+    "doc_name": "WHO_Report",
+    "page_num": 110,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 2\n3.4\n3.5\n3.6\n3.7\nProbability of \ndying from \nany of CVD, \ncancer, diabetes, \nCRD between age \n30 and exact age \n70k (%)\nSuicide mortality \nratek (per 100 000 \npopulation)\nTotal alcohol \nper capita \n(\u2265\u00a015\u00a0years of age) \nconsumptionl \n(litres of pure \nalcohol)\nRoad traffic \nmortality ratek,ay \n(per 100 000 \npopulation)\nProportion \nof women of \nreproductive age \nwho have their \nneed for family \nplanning satisfied \nwith modern \nmethodsm (%)\nAdolescent birth \nraten (per 1000 \nwomen aged \n15\u201319\u00a0",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0110.jpg"
+  },
+  {
+    "id": 222,
+    "doc_name": "WHO_Report",
+    "page_num": 111,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.7\n3.8\n3.9\nAdolescent birth \nraten (per 1000 \nwomen aged \n10\u201314\u00a0years)\nUHC: Service \ncoverage indexo\nPopulation \nwith household \nexpenditures on \nhealth > 10% of \ntotal household \nexpenditure or \nincomep (%)\nPopulation \nwith household \nexpenditures on \nhealth > 25% of \ntotal household \nexpenditure or \nincomep (%)\nAge-standardized \nmortality rate \nattributed to \nhousehold and \nambient air \npollutionq (per 100 \n000 population) \nMortality rate \nattributed to \nexposure to unsafe \nWASH servicesr (pe",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0111.jpg"
+  },
+  {
+    "id": 223,
+    "doc_name": "WHO_Report",
+    "page_num": 112,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 3\nTable 3. Annex 1-3\n3.a\n3.b\nAge-\nstandardized \nprevalence of \ntobacco use \namong persons \n15 years and \nolders (%) \nDiphtheria-\ntetanus-\npertussis \n(DTP3) \nimmunization \ncoverage \namong 1-year-\noldst (%)\nMeasles-\ncontaining-\nvaccine second-\ndose (MCV2) \nimmunization \ncoverage by \nthe nationally \nrecommended \naget (%) \nPneumococcal \nconjugate 3rd \ndose (PCV3) \nimmunization \ncoverage \namong 1-year \noldst (%)\nHuman \npapillomavirus \n(HPV) \nimmunization \ncoverage \nestimates \namong 15 year-\nold ",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0112.jpg"
+  },
+  {
+    "id": 224,
+    "doc_name": "WHO_Report",
+    "page_num": 113,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.c\n3.d\n1.a\nDensity of \nmedical doctorsw \n(per 10\u00a0000 \npopulation) \nDensity of \nnursing and \nmidwifery \npersonnelw \n(per 10 000 \npopulation) \nDensity of \ndentistsw (per 10 \n000 population) \nDensity of \npharmacistsw \n(per 10 000 \npopulation) \nAverage of 15 \nInternational \nHealth \nRegulations core \ncapacity scoresx\nPercentage of \nbloodstream \ninfections due \nto methicillin-\nresistant \nStaphylococcus \naureusy (%)\nPercentage of \nbloodstream \ninfections due \nto Escherichia \ncoli resistant to \n3rd-gen",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0113.jpg"
+  },
+  {
+    "id": 225,
+    "doc_name": "WHO_Report",
+    "page_num": 114,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 3\n3.a\n3.b\nAge-\nstandardized \nprevalence of \ntobacco use \namong persons \n15 years and \nolders (%) \nDiphtheria-\ntetanus-\npertussis \n(DTP3) \nimmunization \ncoverage \namong 1-year-\noldst (%)\nMeasles-\ncontaining-\nvaccine second-\ndose (MCV2) \nimmunization \ncoverage by \nthe nationally \nrecommended \naget (%) \nPneumococcal \nconjugate 3rd \ndose (PCV3) \nimmunization \ncoverage \namong 1-year \noldst (%)\nHuman \npapillomavirus \n(HPV) \nimmunization \ncoverage \nestimates \namong 15 year-\nold girlst (%)\nTotal ne",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0114.jpg"
+  },
+  {
+    "id": 226,
+    "doc_name": "WHO_Report",
+    "page_num": 115,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.c\n3.d\n1.a\nDensity of \nmedical doctorsw \n(per 10\u00a0000 \npopulation) \nDensity of \nnursing and \nmidwifery \npersonnelw \n(per 10 000 \npopulation) \nDensity of \ndentistsw (per 10 \n000 population) \nDensity of \npharmacistsw \n(per 10 000 \npopulation) \nAverage of 15 \nInternational \nHealth \nRegulations core \ncapacity scoresx\nPercentage of \nbloodstream \ninfections due \nto methicillin-\nresistant \nStaphylococcus \naureusy (%)\nPercentage of \nbloodstream \ninfections due \nto Escherichia \ncoli resistant to \n3rd-gen",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0115.jpg"
+  },
+  {
+    "id": 227,
+    "doc_name": "WHO_Report",
+    "page_num": 116,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 3\n3.a\n3.b\nAge-\nstandardized \nprevalence of \ntobacco use \namong persons \n15 years and \nolders (%) \nDiphtheria-\ntetanus-\npertussis \n(DTP3) \nimmunization \ncoverage \namong 1-year-\noldst (%)\nMeasles-\ncontaining-\nvaccine second-\ndose (MCV2) \nimmunization \ncoverage by \nthe nationally \nrecommended \naget (%) \nPneumococcal \nconjugate 3rd \ndose (PCV3) \nimmunization \ncoverage \namong 1-year \noldst (%)\nHuman \npapillomavirus \n(HPV) \nimmunization \ncoverage \nestimates \namong 15 year-\nold girlst (%)\nTotal ne",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0116.jpg"
+  },
+  {
+    "id": 228,
+    "doc_name": "WHO_Report",
+    "page_num": 117,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.c\n3.d\n1.a\nDensity of \nmedical doctorsw \n(per 10\u00a0000 \npopulation) \nDensity of \nnursing and \nmidwifery \npersonnelw \n(per 10 000 \npopulation) \nDensity of \ndentistsw (per 10 \n000 population) \nDensity of \npharmacistsw \n(per 10 000 \npopulation) \nAverage of 15 \nInternational \nHealth \nRegulations core \ncapacity scoresx\nPercentage of \nbloodstream \ninfections due \nto methicillin-\nresistant \nStaphylococcus \naureusy (%)\nPercentage of \nbloodstream \ninfections due \nto Escherichia \ncoli resistant to \n3rd-gen",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0117.jpg"
+  },
+  {
+    "id": 229,
+    "doc_name": "WHO_Report",
+    "page_num": 118,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 3\n3.a\n3.b\nAge-\nstandardized \nprevalence of \ntobacco use \namong persons \n15 years and \nolders (%) \nDiphtheria-\ntetanus-\npertussis \n(DTP3) \nimmunization \ncoverage \namong 1-year-\noldst (%)\nMeasles-\ncontaining-\nvaccine second-\ndose (MCV2) \nimmunization \ncoverage by \nthe nationally \nrecommended \naget (%) \nPneumococcal \nconjugate 3rd \ndose (PCV3) \nimmunization \ncoverage \namong 1-year \noldst (%)\nHuman \npapillomavirus \n(HPV) \nimmunization \ncoverage \nestimates \namong 15 year-\nold girlst (%)\nTotal ne",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0118.jpg"
+  },
+  {
+    "id": 230,
+    "doc_name": "WHO_Report",
+    "page_num": 119,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "3.c\n3.d\n1.a\nDensity of \nmedical doctorsw \n(per 10\u00a0000 \npopulation) \nDensity of \nnursing and \nmidwifery \npersonnelw \n(per 10 000 \npopulation) \nDensity of \ndentistsw (per 10 \n000 population) \nDensity of \npharmacistsw \n(per 10 000 \npopulation) \nAverage of 15 \nInternational \nHealth \nRegulations core \ncapacity scoresx\nPercentage of \nbloodstream \ninfections due \nto methicillin-\nresistant \nStaphylococcus \naureusy (%)\nPercentage of \nbloodstream \ninfections due \nto Escherichia \ncoli resistant to \n3rd-gen",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0119.jpg"
+  },
+  {
+    "id": 231,
+    "doc_name": "WHO_Report",
+    "page_num": 120,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 4\nTable 4. Annex 1-4\n2.2\n5.2\n6.1\n6.2\nPrevalence \nof stunting \nin children \nunder 5aa \n(%)\nPrevalence \nof wasting \nin children \nunder 5aa \n(%)\nPrevalence \nof \noverweight \nin children \nunder 5aa \n(%)\nPrevalence \nof \nanaemia in \nwomen of \nreproductive \nage (15\u201349 \nyears)ab (%)\nProportion of ever-\npartnered women \nand girls aged 15\u2013\n49 years subjected \nto physical and/or \nsexual violence by \na current or former \nintimate partner \nin the previous \n12\u00a0monthsac (%) \nProportion of ever-\npartnered w",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0120.jpg"
+  },
+  {
+    "id": 232,
+    "doc_name": "WHO_Report",
+    "page_num": 121,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "6.2\n6.3\n6.a\n7.1\n11.6\n16.1\nGPW\u00a013\nProportion \nof \npopulation \nusing a \nhand-\nwashing \nfacility with \nsoap and \nwaterad (%)\nProportion \nof safely \ntreated \ndomestic \nwastewater \nflowsae (%)\nAmount of water- \nand sanitation-\nrelated official \ndevelopment \nassistance that \nis part of a \ngovernment-\ncoordinated \nspending planaf \n(constant 2020 \nUS$ millions)\nProportion \nof \npopulation \nwith primary \nreliance \non clean \nfuels and \ntechnologyag \n(%)\nAnnual mean \nconcentrations \nof fine \nparticulate \nma",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0121.jpg"
+  },
+  {
+    "id": 233,
+    "doc_name": "WHO_Report",
+    "page_num": 122,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 4\n2.2\n5.2\n6.1\n6.2\nPrevalence \nof stunting \nin children \nunder 5aa \n(%)\nPrevalence \nof wasting \nin children \nunder 5aa \n(%)\nPrevalence \nof \noverweight \nin children \nunder 5aa \n(%)\nPrevalence \nof \nanaemia in \nwomen of \nreproductive \nage (15\u201349 \nyears)ab (%)\nProportion of ever-\npartnered women \nand girls aged 15\u2013\n49 years subjected \nto physical and/or \nsexual violence by \na current or former \nintimate partner \nin the previous \n12\u00a0monthsac (%) \nProportion of ever-\npartnered women \nand girls age",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0122.jpg"
+  },
+  {
+    "id": 234,
+    "doc_name": "WHO_Report",
+    "page_num": 123,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "6.2\n6.3\n6.a\n7.1\n11.6\n16.1\nGPW\u00a013\nProportion \nof \npopulation \nusing a \nhand-\nwashing \nfacility with \nsoap and \nwaterad (%)\nProportion \nof safely \ntreated \ndomestic \nwastewater \nflowsae (%)\nAmount of water- \nand sanitation-\nrelated official \ndevelopment \nassistance that \nis part of a \ngovernment-\ncoordinated \nspending planaf \n(constant 2020 \nUS$ millions)\nProportion \nof \npopulation \nwith primary \nreliance \non clean \nfuels and \ntechnologyag \n(%)\nAnnual mean \nconcentrations \nof fine \nparticulate \nma",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0123.jpg"
+  },
+  {
+    "id": 235,
+    "doc_name": "WHO_Report",
+    "page_num": 124,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 4\n2.2\n5.2\n6.1\n6.2\nPrevalence \nof stunting \nin children \nunder 5aa \n(%)\nPrevalence \nof wasting \nin children \nunder 5aa \n(%)\nPrevalence \nof \noverweight \nin children \nunder 5aa \n(%)\nPrevalence \nof \nanaemia in \nwomen of \nreproductive \nage (15\u201349 \nyears)ab (%)\nProportion of ever-\npartnered women \nand girls aged 15\u2013\n49 years subjected \nto physical and/or \nsexual violence by \na current or former \nintimate partner \nin the previous \n12\u00a0monthsac (%) \nProportion of ever-\npartnered women \nand girls age",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0124.jpg"
+  },
+  {
+    "id": 236,
+    "doc_name": "WHO_Report",
+    "page_num": 125,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "6.2\n6.3\n6.a\n7.1\n11.6\n16.1\nGPW\u00a013\nProportion \nof \npopulation \nusing a \nhand-\nwashing \nfacility with \nsoap and \nwaterad (%)\nProportion \nof safely \ntreated \ndomestic \nwastewater \nflowsae (%)\nAmount of water- \nand sanitation-\nrelated official \ndevelopment \nassistance that \nis part of a \ngovernment-\ncoordinated \nspending planaf \n(constant 2020 \nUS$ millions)\nProportion \nof \npopulation \nwith primary \nreliance \non clean \nfuels and \ntechnologyag \n(%)\nAnnual mean \nconcentrations \nof fine \nparticulate \nma",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0125.jpg"
+  },
+  {
+    "id": 237,
+    "doc_name": "WHO_Report",
+    "page_num": 126,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Part 4\n2.2\n5.2\n6.1\n6.2\nPrevalence \nof stunting \nin children \nunder 5aa \n(%)\nPrevalence \nof wasting \nin children \nunder 5aa \n(%)\nPrevalence \nof \noverweight \nin children \nunder 5aa \n(%)\nPrevalence \nof \nanaemia in \nwomen of \nreproductive \nage (15\u201349 \nyears)ab (%)\nProportion of ever-\npartnered women \nand girls aged 15\u2013\n49 years subjected \nto physical and/or \nsexual violence by \na current or former \nintimate partner \nin the previous \n12\u00a0monthsac (%) \nProportion of ever-\npartnered women \nand girls age",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0126.jpg"
+  },
+  {
+    "id": 238,
+    "doc_name": "WHO_Report",
+    "page_num": 127,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "6.2\n6.3\n6.a\n7.1\n11.6\n16.1\nGPW\u00a013\nProportion \nof \npopulation \nusing a \nhand-\nwashing \nfacility with \nsoap and \nwaterad (%)\nProportion \nof safely \ntreated \ndomestic \nwastewater \nflowsae (%)\nAmount of water- \nand sanitation-\nrelated official \ndevelopment \nassistance that \nis part of a \ngovernment-\ncoordinated \nspending planaf \n(constant 2020 \nUS$ millions)\nProportion \nof \npopulation \nwith primary \nreliance \non clean \nfuels and \ntechnologyag \n(%)\nAnnual mean \nconcentrations \nof fine \nparticulate \nma",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0127.jpg"
+  },
+  {
+    "id": 239,
+    "doc_name": "WHO_Report",
+    "page_num": 128,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "Footnotes\na\t\nWorld population prospects: 2022 revision. New York (NY): United Nations, Department of Economic and Social Affairs, \nPopulation Division; 2022 (https://population.un.org/wpp/, accessed 30 April 2023). For Member States with a total population \nless than 90\u00a0000, the male, female values are not shown but are included in the regional and global sums. Male and female \nmay not sum to both sexes due to rounding.\nb\t Global health estimates 2019: Life expectancy, 2000\u20132019. Geneva: World H",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0128.jpg"
+  },
+  {
+    "id": 240,
+    "doc_name": "WHO_Report",
+    "page_num": 129,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "p\t SDG 3.8.2 Catastrophic health spending (and related indicators) [online database]. Global Health Observatory. Geneva: World \nHealth Organization; 2023. (https://www.who.int/data/gho/data/themes/topics/financial-protection).\nq\t Public health and environment [online database]. Global Health Observatory (GHO) data. Geneva: World Health Organization \n(https://www.who.int/data/gho/data/themes/public-health-and-environment/GHO/public-health-and-environment, accessed \n30 April 2023). WHO Member Stat",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0129.jpg"
+  },
+  {
+    "id": 241,
+    "doc_name": "WHO_Report",
+    "page_num": 130,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "ad\t Progress on household drinking water, sanitation and hygiene 2000-2020: five years into the SDGs. Geneva: World Health \nOrganization and the United Nations Children\u2019s Fund; 2021 (https://washdata.org/sites/default/files/2022-01/jmp-2021-wash-\nhouseholds_3.pdf, accessed 30 April 2023). Comparable estimates are only shown for countries with recent primary data. \nGlobal and regional aggregates are calculated to include country data not shown in the table.\nae\t United Nations Global SDG Indicator",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0130.jpg"
+  },
+  {
+    "id": 242,
+    "doc_name": "WHO_Report",
+    "page_num": 131,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "\u2022Annex 2. Regional groupings1\nWHO African Region\nAlgeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, \nC\u00f4te d\u2019Ivoire, Democratic Republic of the Congo, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Ghana, Guinea, \nGuinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mozambique, Namibia, Niger, Nigeria, \nRwanda, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, So",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0131.jpg"
+  },
+  {
+    "id": 243,
+    "doc_name": "WHO_Report",
+    "page_num": 132,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0132.jpg"
+  },
+  {
+    "id": 244,
+    "doc_name": "WHO_Report",
+    "page_num": 133,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0133.jpg"
+  },
+  {
+    "id": 245,
+    "doc_name": "WHO_Report",
+    "page_num": 134,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0134.jpg"
+  },
+  {
+    "id": 246,
+    "doc_name": "WHO_Report",
+    "page_num": 135,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0135.jpg"
+  },
+  {
+    "id": 247,
+    "doc_name": "WHO_Report",
+    "page_num": 136,
+    "pdf_path": "/Users/air/Desktop/dsai413_rag/data/WHO_Report.pdf",
+    "text_snippet": "HEALTH\nFOR ALL",
+    "image_path": "/Users/air/Desktop/dsai413_rag/images/esa_who/WHO_Report_p0136.jpg"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the total budget allocation mentioned in the report?",
+    "modality": "table",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests table comprehension"
+  },
+  {
+    "id": "q02",
+    "question": "What trend does the main data chart show over the years presented?",
+    "modality": "chart",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests chart/figure interpretation"
+  },
+  {
+    "id": "q03",
+    "question": "What are the main objectives stated in the executive summary?",
+    "modality": "text",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests text-based retrieval"
+  },
+  {
+    "id": "q04",
+    "question": "What geographical regions are highlighted in the maps or figures?",
+    "modality": "figure",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests spatial/visual understanding"
+  },
+  {
+    "id": "q05",
+    "question": "What are the key findings or conclusions of the report?",
+    "modality": "text",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests multi-page synthesis"
+  },
+  {
+    "id": "q06",
+    "question": "What specific numbers or statistics are presented in the data tables?",
+    "modality": "table",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests precise numerical extraction"
+  },
+  {
+    "id": "q07",
+    "question": "What organizations or institutions are mentioned in the document?",
+    "modality": "text",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests entity extraction"
+  },
+  {
+    "id": "q08",
+    "question": "Describe the visual layout of the most complex figure or infographic.",
+    "modality": "figure",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests visual description capability"
+  },
+  {
+    "id": "q09",
+    "question": "What time period or years does the data in this report cover?",
+    "modality": "text",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests temporal extraction"
+  },
+  {
+    "id": "q10",
+    "question": "What recommendations or action items are proposed?",
+    "modality": "text",
+    "expected_doc": null,
+    "expected_page": null,
+    "notes": "Tests recommendation extraction"
+  }
+]

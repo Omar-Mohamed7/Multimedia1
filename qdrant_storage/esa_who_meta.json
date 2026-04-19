@@ -1,0 +1,8 @@
+{
+  "index_name": "esa_who",
+  "embedding_dim": 128,
+  "model_name": "vidore/colpali-v1.2",
+  "n_pages": 248,
+  "qdrant_mode": "memory",
+  "qdrant_path": "/Users/air/Desktop/dsai413_rag/qdrant_storage"
+}

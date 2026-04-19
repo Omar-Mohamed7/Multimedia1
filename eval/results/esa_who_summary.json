@@ -1,0 +1,19 @@
+{
+  "index_name": "esa_who",
+  "n_queries": 10,
+  "modes_tested": [
+    "colpali",
+    "hybrid"
+  ],
+  "top_k": 5,
+  "per_mode": {
+    "colpali": {
+      "avg_retrieval_score": 13.313,
+      "avg_total_latency_s": 149.293
+    },
+    "hybrid": {
+      "avg_retrieval_score": 0.7669,
+      "avg_total_latency_s": 2.404
+    }
+  }
+}
